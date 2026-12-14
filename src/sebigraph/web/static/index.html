@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEBIGraph: which SEBI circular is in force</title>
+<meta name="description" content="Paste your compliance policy and see which SEBI circulars it cites have been replaced, by what and when, with a downloadable audit note. Built on HydraDB and SelfGraph.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230f3d5c%22/%3E%3Cpath d=%22M8 11h16M8 21h16%22 stroke=%22%23fff%22 stroke-width=%223%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css?v=9">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="/">SEBIGraph</a>
+    <nav><a href="#check">Check citations</a><a href="#explore">Trace a circular</a><a href="#ask-section">Ask</a><a href="#how">How it works</a><a href="#numbers">Benchmark</a><a href="#" id="repo-link">Source</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="check">
+    <h1>Paste your policy. See which SEBI circulars it cites are no longer in force.</h1>
+    <p class="lede">Every circular number in your text is checked against the supersession graph of
+      <span data-corpus>728</span> SEBI circulars (to <span data-cutoff>12 Aug 2026</span>). You get what replaced it, when,
+      and whether the regulation it rests on was repealed. No AI is involved: the same text always gives the same result.
+      Coverage: the <span data-corpus>728</span> circulars in the public SEBI circulars dataset (2010 to
+      <span data-cutoff>12 Aug 2026</span>), not every circular SEBI has issued; numbers we do not hold are flagged.</p>
+    <p class="banner">SEBI (Stock Brokers) Regulations, 1992 were repealed on 7 January 2026.
+      <button type="button" class="linkish" id="brokers-sample">Check the Master Circular for Stock Brokers</button></p>
+    <form id="check-form" class="ask" autocomplete="off">
+      <label for="cq" class="sr">Circular numbers or policy text</label>
+      <textarea id="cq" rows="4" maxlength="20000" required
+        placeholder="Paste a paragraph of your policy, or upload the file (PDF, Word, text). Circulars cited by number (SEBI/HO/DDHS-PoD-2/P/CIR/2024/44) or by date (SEBI circular dated May 15, 2024) are both checked."></textarea>
+      <div class="ask-row">
+        <button type="button" class="ghost" id="check-sample">Try a sample paragraph</button>
+        <label class="ghost upload" for="cfile">Upload a file</label>
+        <input type="file" id="cfile" class="sr" title="PDF, Word (.docx) or text, up to 4 MB" accept=".pdf,.docx,.txt,.md,application/pdf,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+        <button type="submit" id="check-go">Check citations</button>
+        <span class="cover"><b>Covers circulars up to <span data-cutoff>12 Aug 2026</span>.</b> Anything newer is not checked.</span>
+      </div>
+    </form>
+    <p id="check-status" class="status" role="status" aria-live="polite"></p>
+    <div id="check-out" hidden>
+      <table class="bench check-table"><thead><tr><th scope="col">Circular you cited</th><th scope="col">Status in our corpus</th><th scope="col">What replaced it</th></tr></thead><tbody></tbody></table>
+      <p class="fine" id="unknown" hidden></p>
+      <button type="button" id="export">Download audit note</button>
+      <p class="fine" id="snap-note" hidden>This host reads the graph's answers from an export of the HydraDB graph
+        (<span data-snapshot></span>), checked identical to the live graph for all <span data-corpus>728</span> circulars.
+        The Docker version queries HydraDB on every request.</p>
+      <p class="fine">"No replacement found" means none of our circulars retires it; we miss about 15% of replacements. When we say
+        "Superseded", a hand check of 50 random replacement links found 29 right, 12 right only for some entity types (a master circular retires a shared circular just for its own audience), 8 wrong and 1 unclear. "Possibly superseded" means a newer circular cites it only as a reference, without repeal wording, so we do not
+        claim it. Open the replacing circular and check it covers your entity type before you rely on it.</p>
+    </div>
+  </section>
+
+  <section class="explore" id="explore">
+    <h2>Trace a circular</h2>
+    <p class="lede-sm">Type a circular number or a few words of its subject. You get the circulars that replaced it, the ones it
+      replaced, and the regulations it rests on, from the same graph as the checker. Every name in the history opens its own history.</p>
+    <form id="explore-form" class="ask search" autocomplete="off" role="search">
+      <label for="xq" class="sr">Circular number or subject words</label>
+      <input id="xq" type="search" maxlength="200" placeholder="SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90, or: master circular mutual funds">
+      <button type="submit">Search</button>
+    </form>
+    <p id="explore-status" class="status" role="status" aria-live="polite"></p>
+    <ul id="hits" class="hits" hidden></ul>
+    <article id="history" class="history" hidden aria-live="polite"></article>
+  </section>
+
+  <section class="for">
+    <h2>For compliance teams at brokers, AMCs, PMS and advisers</h2>
+    <p>The checker above stays free. In the paid pilot you send your policy documents once; within two working days of
+      each new batch of SEBI circulars we send back every clause that cites a replaced circular or a repealed
+      regulation, with the dated chain and the source links, ready for your compliance file. Your compliance head
+      signs off; we do not change your policies. Tracing one policy's citations by hand on sebi.gov.in takes about an
+      hour; the checker does the first pass in seconds. The pilot is run by hand (automatic monitoring is not built
+      yet). Free for 30 days, then INR 15,000 a month per entity (INR 2,999 for a solo adviser or analyst).</p>
+    <a class="cta" id="pilot" href="#pilot-form">Ask for a pilot</a>
+    <form id="pilot-form" class="pilot">
+      <label>Firm type <select name="firm" required><option value="">Choose</option><option>Stock broker</option>
+        <option>AMC / mutual fund</option><option>Portfolio manager</option><option>Investment adviser / research analyst</option>
+        <option>Depository participant</option><option>Other</option></select></label>
+      <label>Policies you maintain <input name="policies" type="number" min="1" max="10000" required></label>
+      <label>Work email <input name="email" type="email" maxlength="200" required></label>
+      <button type="submit">Request pilot</button>
+      <p class="fine" id="pilot-status" role="status">We use your email only to reply about the pilot.</p>
+    </form>
+  </section>
+
+  <section class="askq" id="ask-section">
+    <h2>Ask a question (AI, experimental)</h2>
+    <p class="lede-sm">A language model answers from the circulars, next to a standard vector-search answer for comparison.
+      It cites the circular in force and the chain that replaced the old one. Use it to find which circulars to read,
+      not as the answer to file: on our test set 7 in 10 answers are fully right. The example questions are answered from a saved run.</p>
+
+    <form id="ask" class="ask" autocomplete="off">
+      <label for="q" class="sr">Your question</label>
+      <textarea id="q" rows="2" maxlength="500" placeholder="Which circulars rest on the SEBI (Mutual Funds) Regulations, 1996, and were those regulations replaced?" required></textarea>
+      <div class="ask-row">
+        <label class="toggle"><input type="checkbox" id="compare" checked> Compare with vector RAG</label>
+        <button type="submit" id="go">Ask</button>
+      </div>
+    </form>
+    <div class="examples" id="examples" aria-label="Example questions"></div>
+    <p class="fine" id="lite-note" hidden>On this host the example questions show their saved runs. Free-text questions
+      need the search index and a model key, which run in the Docker version (see the source).</p>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="results" class="results" hidden>
+    <div class="cols" id="cols"></div>
+  </section>
+
+  <section id="how" class="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Find the passages.</b> BM25 and dense search over 78,585 chunks of 728 SEBI circulars, then a cross-encoder rerank. The vector baseline stops here.</li>
+      <li><b>Check what replaced them.</b> For each circular found, HydraDB walks incoming <code>SUPERSEDES</code> edges up to four hops to reach the circular in force, and checks whether its regulation was repealed.</li>
+      <li><b>Answer with the path.</b> The current circular's passages go in beside the old one, with one line per replacement. The model cites both and says which one applies.</li>
+    </ol>
+    <p class="fine">SelfGraph reads every circular's text into HydraDB (820 entities, 3,057 relations) and keeps the source of each fact. Its supersession edges
+      agree with the dataset's own lineage table at 0.96 precision and 0.85 recall, but that table was built by a similar heuristic:
+      by hand, 29 of 50 random edges are right, 12 right only for some entity types, 8 wrong.</p>
+  </section>
+
+  <section id="numbers" class="numbers">
+    <h2>How often is it right?</h2>
+    <p><b>Citation checker:</b> it finds 85 in 100 of the replacements in the dataset's lineage table. When it says a circular
+      was replaced, a hand check of 50 random replacement links found 29 right, 12 right only for some entity types (a master circular retires a shared circular just for its own audience), 8 wrong and 1 unclear. Regulation repeals are labelled with how each was checked. <b>Answers:</b> 195 held-out test questions from the dataset's gold set, run once on a frozen configuration. Same chunks, same model (gpt-4.1-mini), same prompt and evidence budget for every system.</p>
+    <table class="bench" id="bench">
+      <thead><tr><th scope="col">System</th><th scope="col">Accuracy</th><th scope="col">95% range</th><th scope="col">Cost per question</th><th scope="col">Median time</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="fine">Honest reading: overall the AI answers tie the strongest vector setup (+4.1 points, 21 questions won,
+      13 lost, p = 0.23, the size of run-to-run noise). The only significant gap is over the weakest system, a filter on the
+      dataset's own metadata. The gain comes from questions where the law changed: on questions whose
+      regulation was repealed it answers 11 of 15 correctly against 5 of 15 (the gold answers ask for the word "repealed",
+      which the graph's path line also uses; without that slice the two are tied). Every number reruns with <code>make eval</code>.</p>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">Built by Arpit Walia for the HydraDB "Prove It" hackathon, on HydraDB and SelfGraph.
+  Data: SEBI circulars dataset (CC BY 4.0). Not legal advice; check the circular itself before you rely on it.</div></footer>
+
+<template id="arm-tpl">
+  <article class="arm">
+    <header class="arm-head"><h3></h3><span class="meta"></span></header>
+    <div class="answer"></div>
+    <div class="path" hidden><h4>Supersession path</h4><ol class="trail"></ol></div>
+    <div class="sources"><h4>Cited circulars</h4><ul></ul></div>
+    <details class="evidence"><summary>Evidence the model read</summary><ol></ol></details>
+  </article>
+</template>
+<script src="/static/app.js?v=9"></script>
+</body>
+</html>
