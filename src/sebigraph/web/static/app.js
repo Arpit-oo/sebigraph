@@ -1,4 +1,5 @@
 const $ = (s, el = document) => el.querySelector(s);
+const cat = () => window.neko || { say() {}, mood() {}, check() {}, busy() {}, fail() {}, trace() {} };
 const form = $("#ask"), q = $("#q"), go = $("#go"), statusEl = $("#status");
 const NAMES = {
   graph_supersession: "HydraDB graph (ours)",
@@ -81,6 +82,7 @@ function renderArm(a) {
 async function ask(question) {
   go.disabled = true;
   setStatus("Searching 78,585 passages and walking the supersession graph…");
+  cat().busy("Reading 78,585 passages…");
   try {
     const r = await fetch("/api/ask", {
       method: "POST", headers: { "Content-Type": "application/json" },
@@ -93,9 +95,10 @@ async function ask(question) {
     cols.classList.toggle("one", body.arms.length === 1);
     $("#results").hidden = false;
     setStatus("");
+    cat().mood("happy", "Answers below, each with its sources.");
     $("#results").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   } catch (e) {
-    setStatus(e.message, true);
+    setStatus(e.message, true); cat().fail(e.message);
   } finally {
     go.disabled = false;
   }
@@ -145,14 +148,14 @@ $("#brokers-sample").addEventListener("click", () => {
 });
 async function runCheck(url, init, busy) {
   $("#check-go").disabled = true;
-  cstatus.textContent = busy; cstatus.classList.remove("err");
+  cstatus.textContent = busy; cstatus.classList.remove("err"); cat().busy();
   try {
     const r = await fetch(url, init);
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(detailText(d.detail) || `Request failed (${r.status}).`);
     renderCheck(d);
     return d;
-  } catch (err) { cstatus.textContent = err.message; cstatus.classList.add("err"); return null; }
+  } catch (err) { cstatus.textContent = err.message; cstatus.classList.add("err"); cat().fail(err.message); return null; }
   finally { $("#check-go").disabled = false; }
 }
 cform.addEventListener("submit", e => {
@@ -174,6 +177,7 @@ $("#cfile").addEventListener("change", e => {
 });
 function renderCheck(d) {
     lastCheck = d;
+    cat().check(d);
     const unk = $("#unknown");
     unk.hidden = !d.unknown.length;
     unk.textContent = d.unknown.length ? `Not in our corpus, so we cannot vouch for their status (check sebi.gov.in): ${d.unknown.join(", ")}` : "";
@@ -291,7 +295,7 @@ async function showHistory(n) {
     box.querySelectorAll("[data-more]").forEach(b => b.addEventListener("click", () => {
       b.previousElementSibling.querySelectorAll("li[hidden]").forEach(li => li.hidden = false); b.remove();
     }));
-    box.hidden = false; xerr("");
+    box.hidden = false; xerr(""); cat().trace(d);
     $("#explore").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   } catch (e) { xerr(e.message); }
 }

@@ -5,31 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SEBIGraph: which SEBI circular is in force</title>
 <meta name="description" content="Paste your compliance policy and see which SEBI circulars it cites have been replaced, by what and when, with a downloadable audit note. Built on HydraDB and SelfGraph.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230f3d5c%22/%3E%3Cpath d=%22M8 11h16M8 21h16%22 stroke=%22%23fff%22 stroke-width=%223%22/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M5 13 6 3l7 5h6l7-5 1 10c1 9-5 15-11 15S4 22 5 13Z%22 fill=%22%231d1a24%22/%3E%3Ccircle cx=%2212%22 cy=%2216%22 r=%222.6%22 fill=%22%23fdf8e6%22/%3E%3Ccircle cx=%2220%22 cy=%2216%22 r=%222.6%22 fill=%22%23fdf8e6%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/app.css?v=9">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css?v=10">
 </head>
 <body>
 <header class="top">
   <div class="wrap top-row">
-    <a class="brand" href="/">SEBIGraph</a>
+    <a class="brand" href="/"><svg class="brand-cat" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13 6 3l7 5h6l7-5 1 10c1 9-5 15-11 15S4 22 5 13Z"/><circle cx="12" cy="16" r="2.6"/><circle cx="20" cy="16" r="2.6"/></svg>SEBIGraph</a>
     <nav><a href="#check">Check citations</a><a href="#explore">Trace a circular</a><a href="#ask-section">Ask</a><a href="#how">How it works</a><a href="#numbers">Benchmark</a><a href="#" id="repo-link">Source</a></nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero" id="check">
-    <h1>Paste your policy. See which SEBI circulars it cites are no longer in force.</h1>
-    <p class="lede">Every circular number in your text is checked against the supersession graph of
-      <span data-corpus>728</span> SEBI circulars (to <span data-cutoff>12 Aug 2026</span>). You get what replaced it, when,
-      and whether the regulation it rests on was repealed. No AI is involved: the same text always gives the same result.
-      Coverage: the <span data-corpus>728</span> circulars in the public SEBI circulars dataset (2010 to
-      <span data-cutoff>12 Aug 2026</span>), not every circular SEBI has issued; numbers we do not hold are flagged.</p>
-    <p class="banner">SEBI (Stock Brokers) Regulations, 1992 were repealed on 7 January 2026.
-      <button type="button" class="linkish" id="brokers-sample">Check the Master Circular for Stock Brokers</button></p>
-    <form id="check-form" class="ask" autocomplete="off">
+<div class="band" id="check">
+  <div class="wrap hero">
+    <div class="copy">
+      <h1>Paste your policy. See which SEBI circulars it cites are no longer in force.</h1>
+      <p class="lede">Every circular number in your text is checked against the supersession graph of
+        <span data-corpus>728</span> SEBI circulars. You get what replaced it, when, and whether the regulation it rests on
+        was repealed. No AI is involved: the same text always gives the same result.</p>
+    </div>
+    <div class="stage">
+      <div class="bubble" id="bubble" aria-hidden="true">mrrp?</div>
+      <div class="arch" aria-hidden="true"><div class="sun"></div><div class="hill"></div></div>
+      <div class="catwrap" id="catWrap" role="button" tabindex="0" aria-label="Boop Mochi, the lucky cat"><svg class="cat" id="cat" viewBox="0 0 400 400" aria-hidden="true"></svg></div>
+    </div>
+    <form id="check-form" class="ask checkcard" autocomplete="off">
       <label for="cq" class="sr">Circular numbers or policy text</label>
       <textarea id="cq" rows="4" maxlength="20000" required
         placeholder="Paste a paragraph of your policy, or upload the file (PDF, Word, text). Circulars cited by number (SEBI/HO/DDHS-PoD-2/P/CIR/2024/44) or by date (SEBI circular dated May 15, 2024) are both checked."></textarea>
@@ -37,10 +40,19 @@
         <button type="button" class="ghost" id="check-sample">Try a sample paragraph</button>
         <label class="ghost upload" for="cfile">Upload a file</label>
         <input type="file" id="cfile" class="sr" title="PDF, Word (.docx) or text, up to 4 MB" accept=".pdf,.docx,.txt,.md,application/pdf,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
-        <button type="submit" id="check-go">Check citations</button>
-        <span class="cover"><b>Covers circulars up to <span data-cutoff>12 Aug 2026</span>.</b> Anything newer is not checked.</span>
+        <button type="submit" id="check-go" class="primary">Check citations</button>
       </div>
+      <p class="cover">Covers circulars up to <span data-cutoff>12 Aug 2026</span>. Anything newer is not checked.</p>
     </form>
+    <p class="banner"><span>SEBI (Stock Brokers) Regulations, 1992 were repealed on 7 January 2026.</span>
+      <button type="button" class="linkish" id="brokers-sample">Check the Master Circular for Stock Brokers</button></p>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="sheet" aria-label="Citation check results">
+    <p class="fine coverage">Coverage: the <span data-corpus>728</span> circulars in the public SEBI circulars dataset (2010 to
+      <span data-cutoff>12 Aug 2026</span>), not every circular SEBI has issued; numbers we do not hold are flagged.</p>
     <p id="check-status" class="status" role="status" aria-live="polite"></p>
     <div id="check-out" hidden>
       <table class="bench check-table"><thead><tr><th scope="col">Circular you cited</th><th scope="col">Status in our corpus</th><th scope="col">What replaced it</th></tr></thead><tbody></tbody></table>
@@ -62,7 +74,7 @@
     <form id="explore-form" class="ask search" autocomplete="off" role="search">
       <label for="xq" class="sr">Circular number or subject words</label>
       <input id="xq" type="search" maxlength="200" placeholder="SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90, or: master circular mutual funds">
-      <button type="submit">Search</button>
+      <button type="submit" class="primary">Search</button>
     </form>
     <p id="explore-status" class="status" role="status" aria-live="polite"></p>
     <ul id="hits" class="hits" hidden></ul>
@@ -84,7 +96,7 @@
         <option>Depository participant</option><option>Other</option></select></label>
       <label>Policies you maintain <input name="policies" type="number" min="1" max="10000" required></label>
       <label>Work email <input name="email" type="email" maxlength="200" required></label>
-      <button type="submit">Request pilot</button>
+      <button type="submit" class="primary">Request pilot</button>
       <p class="fine" id="pilot-status" role="status">We use your email only to reply about the pilot.</p>
     </form>
   </section>
@@ -100,7 +112,7 @@
       <textarea id="q" rows="2" maxlength="500" placeholder="Which circulars rest on the SEBI (Mutual Funds) Regulations, 1996, and were those regulations replaced?" required></textarea>
       <div class="ask-row">
         <label class="toggle"><input type="checkbox" id="compare" checked> Compare with vector RAG</label>
-        <button type="submit" id="go">Ask</button>
+        <button type="submit" id="go" class="primary">Ask</button>
       </div>
     </form>
     <div class="examples" id="examples" aria-label="Example questions"></div>
@@ -141,7 +153,7 @@
   </section>
 </main>
 
-<footer class="foot"><div class="wrap">Built by Arpit Walia for the HydraDB "Prove It" hackathon, on HydraDB and SelfGraph.
+<footer class="foot"><svg class="drip" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V22C1160 22 1150 52 1120 52C1090 52 1094 18 1040 18C980 18 982 34 930 34C888 34 884 6 830 6C782 6 790 64 750 64C712 64 720 16 664 16C616 16 608 42 566 42C522 42 524 10 470 10C420 10 418 46 376 46C336 46 340 20 290 20C240 20 236 58 196 58C158 58 162 14 110 14C64 14 58 30 0 26Z"/></svg><div class="wrap">Built by Arpit Walia for the HydraDB "Prove It" hackathon, on HydraDB and SelfGraph.
   Data: SEBI circulars dataset (CC BY 4.0). Not legal advice; check the circular itself before you rely on it.</div></footer>
 
 <template id="arm-tpl">
@@ -153,6 +165,8 @@
     <details class="evidence"><summary>Evidence the model read</summary><ol></ol></details>
   </article>
 </template>
-<script src="/static/app.js?v=9"></script>
+<script src="/static/mochi.js?v=10"></script>
+<script src="/static/neko.js?v=10"></script>
+<script src="/static/app.js?v=10"></script>
 </body>
 </html>
