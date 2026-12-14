@@ -30,7 +30,8 @@
       const maybe = d.circulars.filter(c => c.status === "possibly_superseded").length;
       if (sup || reg) {
         const bits = [sup && `${plural(sup, "was", "were")} replaced`, reg && `${reg} ${reg === 1 ? "rests" : "rest"} on a repealed regulation`].filter(Boolean);
-        return mood("surprised", `Of ${plural(d.found, "circular", "circulars")}: ${bits.join(", ")}. Details below.`);
+        if (d.found === 1) return mood("surprised", sup ? "This one was replaced. Cite the newer circular below." : "This one rests on a repealed regulation. Details below.");
+        return mood("surprised", `Of ${d.found} circulars: ${bits.join(", ")}. Details below.`);
       }
       if (maybe) return mood("curious", `${plural(maybe, "circular is", "circulars are")} cited by newer ones. Worth a look below.`);
       mood("happy", `None of ${d.found === 1 ? "this one" : `these ${d.found}`} has a replacement in my graph. Lucky!`);
