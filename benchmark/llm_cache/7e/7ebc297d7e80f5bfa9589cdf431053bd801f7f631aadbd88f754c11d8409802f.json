@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"For closed-ended mutual fund schemes, the illiquid-securities valuation limits of 15% and 20% applicable to open-ended funds are increased to 25%.\",\"citations\":[1],\"abstain\":false}", "input_tokens": 3096, "output_tokens": 48, "latency_s": 1.6201827000477351}

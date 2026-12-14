@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"A listed entity that has issued Indian Depository Receipts (IDRs) must file its IDR holding pattern with the stock exchange on a quarterly basis within fifteen days of the end of the quarter.\",\"citations\":[1,2,3],\"abstain\":false}", "input_tokens": 2167, "output_tokens": 58, "latency_s": 2.129457899951376}

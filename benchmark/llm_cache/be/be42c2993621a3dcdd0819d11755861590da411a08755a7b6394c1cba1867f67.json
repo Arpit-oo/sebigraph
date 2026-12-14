@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"A commodity futures contract must have traded for at least 90% of the trading days during the previous twelve months to be eligible as a commodity index constituent.\",\"citations\":[1,2,4,5],\"abstain\":false}", "input_tokens": 2875, "output_tokens": 51, "latency_s": 1.653819700004533}

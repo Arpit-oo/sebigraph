@@ -1,0 +1,33 @@
+{
+ "_about": "Secondary, dev-contaminated view: the frozen configuration on all 260 golden_v7 questions (65 dev + 195 test).",
+ "n": 260,
+ "accuracy": {
+  "graph_supersession": 0.7154,
+  "hybrid_rerank": 0.6654,
+  "hybrid_rerank_inforce": 0.5
+ },
+ "paired_vs_graph_supersession": {
+  "hybrid_rerank": {
+   "diff": 0.05,
+   "ci95": [
+    0.0,
+    0.1
+   ],
+   "wins": 29,
+   "losses": 16,
+   "mcnemar_p": 0.07245426016254441,
+   "holm_p": 0.07245426016254441
+  },
+  "hybrid_rerank_inforce": {
+   "diff": 0.2153846153846154,
+   "ci95": [
+    0.1576923076923077,
+    0.27307692307692305
+   ],
+   "wins": 65,
+   "losses": 9,
+   "mcnemar_p": 1.3509940352772296e-11,
+   "holm_p": 2.701988070554459e-11
+  }
+ }
+}

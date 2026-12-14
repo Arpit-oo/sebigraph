@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The minimum average daily turnover of underlying agricultural commodity futures over the previous twelve months to be eligible as an options underlying is INR 100 crore.\",\"citations\":[1,2,3],\"abstain\":false}", "input_tokens": 2327, "output_tokens": 46, "latency_s": 1.7925497999531217}

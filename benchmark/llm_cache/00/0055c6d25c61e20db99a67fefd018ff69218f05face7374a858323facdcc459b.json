@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"For closed-ended funds, the illiquid securities valuation limits of 15% and 20% applicable to open-ended funds are increased to 20% and 25% respectively.\",\"citations\":[3,5,6,7,11],\"abstain\":false}", "input_tokens": 3148, "output_tokens": 58, "latency_s": 1.8674938000040129}

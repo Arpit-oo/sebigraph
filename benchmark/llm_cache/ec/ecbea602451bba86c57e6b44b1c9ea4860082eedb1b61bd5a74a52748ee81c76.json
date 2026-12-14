@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"Excess client margin is identified when client margin exceeds 90% of the client collateral for trading-member-level risk reduction mode monitoring.\",\"citations\":[1,2,3,4],\"abstain\":false}", "input_tokens": 3242, "output_tokens": 46, "latency_s": 2.0400832000304945}

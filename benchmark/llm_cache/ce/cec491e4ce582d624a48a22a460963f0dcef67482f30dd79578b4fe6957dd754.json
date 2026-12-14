@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\": \"The provided SEBI circulars do not contain any specific RBI rules or guidelines on how often gold used as loan collateral must be revalued by NBFCs.\", \"citations\": [1,2,3,4,5,6,7,8,9,10,11], \"abstain\": true}", "input_tokens": 3207, "output_tokens": 71, "latency_s": 2.201246100012213}

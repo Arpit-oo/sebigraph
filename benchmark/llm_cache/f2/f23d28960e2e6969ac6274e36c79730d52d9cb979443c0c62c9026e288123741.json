@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The SEBI July 2020 master circular for the commodity derivatives market states that \\\"references in the circular to the Statutes/Regulations which now stand repealed have been suitably updated.\\\"\",\"citations\":[1,3],\"abstain\":false}", "input_tokens": 1833, "output_tokens": 55, "latency_s": 2.1469316000584513}

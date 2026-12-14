@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The sample-size multiplier that applies to a 'High risk' rated Depository Participant when computing inspection sample sizes is 3.\",\"citations\":[1,2,3,5],\"abstain\":false}", "input_tokens": 3199, "output_tokens": 45, "latency_s": 2.0306127999792807}

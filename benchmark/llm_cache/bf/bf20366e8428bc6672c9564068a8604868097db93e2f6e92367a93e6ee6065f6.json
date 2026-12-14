@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"Under the LODR business-activity disclosure format, the business activities that must be listed are those accounting for 90% of the turnover of the entity.\",\"citations\":[1,2,3],\"abstain\":false}", "input_tokens": 2385, "output_tokens": 50, "latency_s": 1.6833859999896958}

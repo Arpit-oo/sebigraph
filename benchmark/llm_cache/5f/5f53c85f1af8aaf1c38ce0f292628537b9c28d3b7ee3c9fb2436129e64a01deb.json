@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The index derivative position limit for a Category II FPI that is not an individual, family office, or corporate is the higher of 10% of futures open interest or \u20b9500 crore.\",\"citations\":[2,4],\"abstain\":false}", "input_tokens": 2773, "output_tokens": 54, "latency_s": 1.8744119000039063}

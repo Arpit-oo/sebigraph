@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\": \"The provided SEBI circulars do not contain information about the chemical processes causing thermal runaway in an EV lithium-ion battery.\", \"citations\": [], \"abstain\": true}", "input_tokens": 2048, "output_tokens": 40, "latency_s": 1.6354852999793366}

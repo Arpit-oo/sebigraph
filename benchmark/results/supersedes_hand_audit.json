@@ -1,0 +1,317 @@
+{
+ "_about": "Author hand audit of 50 SUPERSEDES edges drawn at random (random.seed(20261214)) from the rule extractor's output, judged from the source text around each citation (script: benchmark/scripts/supersedes_sample.py). One reader, not adjudicated; done after the test run; it changes no benchmark number.",
+ "counts": {
+  "correct": 29,
+  "scoped": 12,
+  "wrong": 8,
+  "unclear": 1
+ },
+ "meaning": {
+  "wrong": "the source cites the target as a reference (often another master circular or a cross-cutting framework); the rule fired because rescission wording appears elsewhere in the document",
+  "scoped": "a master circular for one entity type consolidates a circular that also binds other entity types; superseded only to the extent applicable",
+  "unclear": "a revised framework that may amend rather than replace the earlier one",
+  "correct": "explicit supersede/withdraw wording, a master-circular edition, or a circular consolidated into the entity's own master circular"
+ },
+ "edges": [
+  {
+   "i": 0,
+   "source": "HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026",
+   "target": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2025/110",
+   "verdict": "scoped"
+  },
+  {
+   "i": 1,
+   "source": "SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000103",
+   "target": "SEBI/HO/CFD/DIL1/CIR/P/2021/0000000665",
+   "verdict": "wrong"
+  },
+  {
+   "i": 2,
+   "source": "SEBI/HO/IMD/IMD-POD-1/P/CIR/2024/80",
+   "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/046",
+   "verdict": "correct"
+  },
+  {
+   "i": 3,
+   "source": "HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026",
+   "target": "SEBI/HO/IMD/IMD-RAC-2/P/CIR/2023/000175",
+   "verdict": "correct"
+  },
+  {
+   "i": 4,
+   "source": "HO/19/34/11(6)2025-AFD-POD1/I/12928/2026",
+   "target": "SEBI/HO/AFD/PoD1/CIR/2023/189",
+   "verdict": "correct"
+  },
+  {
+   "i": 5,
+   "source": "SEBI/HO/CFD/PoD2/CIR/P/0155",
+   "target": "SEBI/HO/CFD/PoD2/CIR/P/2023/120",
+   "verdict": "correct"
+  },
+  {
+   "i": 6,
+   "source": "HO/49/14/14(2)2026-CFD-POD2/I/4518/2026",
+   "target": "SEBI/HO/CFD/DIL2/CIR/P/2022/45",
+   "verdict": "correct"
+  },
+  {
+   "i": 7,
+   "source": "SEBI/HO/MRD/MRD-PoD-1/P/CIR/2024/168",
+   "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/42",
+   "verdict": "scoped"
+  },
+  {
+   "i": 8,
+   "source": "HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026",
+   "target": "SEBI/HO/IMD/PoD2/P/CIR/2023/129",
+   "verdict": "correct"
+  },
+  {
+   "i": 9,
+   "source": "SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2024/48",
+   "target": "SEBI/HO/CFD/DIL1/CIR/P/2021/0000000665",
+   "verdict": "wrong"
+  },
+  {
+   "i": 10,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90",
+   "target": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/4",
+   "verdict": "correct"
+  },
+  {
+   "i": 11,
+   "source": "HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026",
+   "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/115",
+   "verdict": "correct"
+  },
+  {
+   "i": 12,
+   "source": "SEBI/HO/MRD-PoD2/CIR/P/2024/00181",
+   "target": "SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+   "verdict": "correct"
+  },
+  {
+   "i": 13,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90",
+   "target": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2023/197",
+   "verdict": "correct"
+  },
+  {
+   "i": 14,
+   "source": "HO/19/34/11(6)2025-AFD-POD1/I/12928/2026",
+   "target": "SEBI/HO/AFD/AFD-POD-1/P/CIR/2025/29",
+   "verdict": "correct"
+  },
+  {
+   "i": 15,
+   "source": "HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026",
+   "target": "SEBI/HO/OIAE/IGRD/P/CIR/2022/0150",
+   "verdict": "wrong"
+  },
+  {
+   "i": 16,
+   "source": "HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026",
+   "target": "SEBI/HO/MIRSD/SECFATF/P/CIR/2023/169",
+   "verdict": "wrong"
+  },
+  {
+   "i": 17,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/95",
+   "target": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/56",
+   "verdict": "wrong"
+  },
+  {
+   "i": 18,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/95",
+   "target": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2023/195",
+   "verdict": "wrong"
+  },
+  {
+   "i": 19,
+   "source": "SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/166",
+   "target": "SEBI/HO/AFD-2/CIR/P/2022/175",
+   "verdict": "wrong"
+  },
+  {
+   "i": 20,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/91",
+   "target": "SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2022/65",
+   "verdict": "correct"
+  },
+  {
+   "i": 21,
+   "source": "HO/19/34/11(6)2025-AFD-POD1/I/12928/2026",
+   "target": "SEBI/HO/AFD/PoD/CIR/2024/5",
+   "verdict": "correct"
+  },
+  {
+   "i": 22,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/53",
+   "target": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2022/166",
+   "verdict": "scoped"
+  },
+  {
+   "i": 23,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+   "target": "SEBI/HO/ITD/ITD_VAPT/P/CIR/2023/032",
+   "verdict": "scoped"
+  },
+  {
+   "i": 24,
+   "source": "SEBI/HO/AFD-1/AFD-1-PoD/P/CIR/2024/39",
+   "target": "SEBI/HO/AFD/PoD/CIR/2023/15",
+   "verdict": "correct"
+  },
+  {
+   "i": 25,
+   "source": "SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145",
+   "target": "SEBI/HO/MRD1/ICC1/CIR/P/2022/94",
+   "verdict": "correct"
+  },
+  {
+   "i": 26,
+   "source": "HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026",
+   "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/53",
+   "verdict": "correct"
+  },
+  {
+   "i": 27,
+   "source": "HO/49/14/14(6)2025-CFD-PoD1/I/2771/2026",
+   "target": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/129",
+   "verdict": "correct"
+  },
+  {
+   "i": 28,
+   "source": "HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026",
+   "target": "SEBI/HO/MIRSD/MIRSD-POD/P/CIR/2025/51",
+   "verdict": "scoped"
+  },
+  {
+   "i": 29,
+   "source": "SEBI/HO/AFD-1/AFD-1-PoD/P/CIR/2024/39",
+   "target": "SEBI/HO/AFD/PoD/CIR/P/2023/137",
+   "verdict": "correct"
+  },
+  {
+   "i": 30,
+   "source": "HO/19/34/11(6)2025-AFD-POD1/I/12928/2026",
+   "target": "SEBI/HO/AFD/PoD/CIR/2023/15",
+   "verdict": "correct"
+  },
+  {
+   "i": 31,
+   "source": "SEBI/HO/MRD/MRD-PoD-1/P/CIR/2024/168",
+   "target": "SEBI/HO/EFD1/EFD1_DRA4/P/CIR/2022/104",
+   "verdict": "scoped"
+  },
+  {
+   "i": 32,
+   "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+   "target": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/81",
+   "verdict": "correct"
+  },
+  {
+   "i": 33,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90",
+   "target": "SEBI/HO/ITD/ITD_VAPT/P/CIR/2023/033",
+   "verdict": "scoped"
+  },
+  {
+   "i": 34,
+   "source": "SEBI/HO/MIRSD/POD-1/P/CIR/2023/70",
+   "target": "SEBI/HO/DEPA-III/DEPA-III_SSU/P/CIR/2022/25",
+   "verdict": "scoped"
+  },
+  {
+   "i": 35,
+   "source": "HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026",
+   "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/23",
+   "verdict": "correct"
+  },
+  {
+   "i": 36,
+   "source": "SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/166",
+   "target": "SEBI/HO/MRD1/ICC1/CIR/P/2022/94",
+   "verdict": "scoped"
+  },
+  {
+   "i": 37,
+   "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2024/0161",
+   "target": "SEBI/HO/OIAE/IGRD/P/CIR/2022/0151",
+   "verdict": "correct"
+  },
+  {
+   "i": 38,
+   "source": "SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/136",
+   "target": "SEBI/HO/MRD/MRD-RAC-1/P/CIR/2022/131",
+   "verdict": "correct"
+  },
+  {
+   "i": 39,
+   "source": "SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+   "target": "SEBI/HO/AFD-1/PoD/CIR/P/2022/108",
+   "verdict": "correct"
+  },
+  {
+   "i": 40,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/91",
+   "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+   "verdict": "scoped"
+  },
+  {
+   "i": 41,
+   "source": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/37",
+   "target": "SEBI/HO/CFD/SSEP/CIR/P/2022/66",
+   "verdict": "scoped"
+  },
+  {
+   "i": 42,
+   "source": "HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026",
+   "target": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/95",
+   "verdict": "correct"
+  },
+  {
+   "i": 43,
+   "source": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/0000000103",
+   "target": "SEBI/HO/DDHS/CIR/2021/0000000637",
+   "verdict": "correct"
+  },
+  {
+   "i": 44,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/110",
+   "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/03",
+   "verdict": "correct"
+  },
+  {
+   "i": 45,
+   "source": "SEBI/HO/MRD/MRD-PoD-1/P/CIR/2024/168",
+   "target": "SEBI/HO/MIRSD/SEC-5/P/CIR/2023/0026",
+   "verdict": "scoped"
+  },
+  {
+   "i": 46,
+   "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/95",
+   "target": "SEBI/HO/MIRSD/SECFATF/P/CIR/2024/79",
+   "verdict": "wrong"
+  },
+  {
+   "i": 47,
+   "source": "SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/166",
+   "target": "SEBI/HO/MIRSD/DoP/P/CIR/2022/109",
+   "verdict": "correct"
+  },
+  {
+   "i": 48,
+   "source": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/129",
+   "target": "SEBI/HO/CFD/PoD-1/P/CIR/2023/196",
+   "verdict": "unclear"
+  },
+  {
+   "i": 49,
+   "source": "SEBI/HO/AFD-1/AFD-1-PoD/P/CIR/2024/39",
+   "target": "SEBI/HO/AFD/PoD/CIR/2024/5",
+   "verdict": "correct"
+  }
+ ]
+}

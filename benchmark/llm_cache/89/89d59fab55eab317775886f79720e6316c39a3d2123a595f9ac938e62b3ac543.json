@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"A Banker to an Issue (BTI) must submit its half-yearly compliance report to SEBI within three months from the expiry of the half year.\",\"citations\":[1,2],\"abstain\":false}", "input_tokens": 2672, "output_tokens": 47, "latency_s": 2.287689200020395}

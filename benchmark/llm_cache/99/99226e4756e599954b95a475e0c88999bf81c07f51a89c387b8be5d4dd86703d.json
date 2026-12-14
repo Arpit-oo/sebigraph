@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"A listed NPO on the Social Stock Exchange must submit its statement of utilisation of funds within 45 days from the end of the quarter.\",\"citations\":[9,11],\"abstain\":false}", "input_tokens": 2848, "output_tokens": 44, "latency_s": 2.0788210000027902}

@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"A listed entity must ensure that at least 50% of non-promoter holding is held in dematerialized form. While computing this requirement, government holding in the non-promoter category may be excluded.\",\"citations\":[1,2,3],\"abstain\":false}", "input_tokens": 2968, "output_tokens": 59, "latency_s": 1.7457739000674337}

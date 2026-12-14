@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\": \"The provided SEBI circulars do not contain any information regarding the mandatory status of e-invoicing under GST for businesses with turnover just above five crore rupees.\", \"citations\": [], \"abstain\": true}", "input_tokens": 2780, "output_tokens": 49, "latency_s": 1.7355252999113873}

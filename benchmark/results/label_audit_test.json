@@ -1,0 +1,40 @@
+{
+ "stale_current_questions": 13,
+ "ids": [
+  "v7-ls-001",
+  "v7-ls-003",
+  "v7-ls-004",
+  "v7-ls-005",
+  "v7-ls-006",
+  "v7-ls-007",
+  "v7-ls-015",
+  "v7-ls-016",
+  "v7-ls-021",
+  "v7-ls-023",
+  "v7-ls-024",
+  "v7-mh-020",
+  "v7-rb-017"
+ ],
+ "accuracy": {
+  "dense": {
+   "correct": 0.626,
+   "correct_audit": 0.631
+  },
+  "graph_supersession": {
+   "correct": 0.703,
+   "correct_audit": 0.728
+  },
+  "graph_supersession_nolines": {
+   "correct": 0.646,
+   "correct_audit": 0.667
+  },
+  "hybrid_rerank": {
+   "correct": 0.662,
+   "correct_audit": 0.682
+  },
+  "hybrid_rerank_inforce": {
+   "correct": 0.503,
+   "correct_audit": 0.518
+  }
+ }
+}

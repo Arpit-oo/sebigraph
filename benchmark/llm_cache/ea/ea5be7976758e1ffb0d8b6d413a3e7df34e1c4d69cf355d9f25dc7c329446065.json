@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The evidence does not specify the exact rate at which tax is deducted at source on dividends paid by an Indian company to a resident shareholder.\",\"citations\":[1,8],\"abstain\":true}", "input_tokens": 3291, "output_tokens": 43, "latency_s": 1.9409662999678403}

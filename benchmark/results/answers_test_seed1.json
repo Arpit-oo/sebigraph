@@ -1,0 +1,61 @@
+{
+ "model": "gpt-4.1-mini-2025-04-14",
+ "seed": 1,
+ "split": "test",
+ "n": 195,
+ "arms": {
+  "graph_supersession": {
+   "accuracy": 0.6923076923076923,
+   "ci95": [
+    0.6306410256410256,
+    0.7589743589743589
+   ],
+   "cost_per_q_usd": 0.0014335671794871794,
+   "p50_s": 6.6699517000233755,
+   "p95_s": 9.183953440003096,
+   "by_task": {
+    "body_paraphrase": 0.6,
+    "far_negative": 1.0,
+    "hard_negative": 0.933,
+    "lineage_supersession": 0.333,
+    "multi_hop": 0.6,
+    "numeric_table": 0.727,
+    "repealed_basis": 0.667,
+    "title_direct": 0.9
+   }
+  },
+  "hybrid_rerank": {
+   "accuracy": 0.6615384615384615,
+   "ci95": [
+    0.6,
+    0.7282051282051282
+   ],
+   "cost_per_q_usd": 0.0012545189743589744,
+   "p50_s": 5.43212630006019,
+   "p95_s": 7.749231719988164,
+   "by_task": {
+    "body_paraphrase": 0.644,
+    "far_negative": 1.0,
+    "hard_negative": 0.833,
+    "lineage_supersession": 0.267,
+    "multi_hop": 0.667,
+    "numeric_table": 0.727,
+    "repealed_basis": 0.4,
+    "title_direct": 0.9
+   }
+  }
+ },
+ "paired_vs_graph": {
+  "hybrid_rerank": {
+   "diff": 0.03076923076923077,
+   "ci95": [
+    -0.02564102564102564,
+    0.08717948717948718
+   ],
+   "wins": 19,
+   "losses": 13,
+   "mcnemar_p": 0.37708558747544885,
+   "holm_p": 0.37708558747544885
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The Merchant Banker must submit its compliance report on public-issue allotment activities to SEBI not later than 10:00 PM on T+2 settlement day.\",\"citations\":[13],\"abstain\":false}", "input_tokens": 3290, "output_tokens": 47, "latency_s": 4.9894975000061095}

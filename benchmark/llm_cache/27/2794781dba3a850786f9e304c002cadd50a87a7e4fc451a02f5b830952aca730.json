@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The excess amount over the prescribed 25% threshold must be refunded within 6 weeks of the date of closure of the New Fund Offer (NFO).\",\"citations\":[1,5,8],\"abstain\":false}", "input_tokens": 3272, "output_tokens": 50, "latency_s": 1.9231975000002421}

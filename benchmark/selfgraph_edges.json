@@ -1,0 +1,4358 @@
+[
+ {
+  "source": "/CIR/2023/150 dated September 04, 2023",
+  "type": "ISSUED_UNDER",
+  "target": "NCS Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "/ISD/CIR/P/2021/617 dated August 13, 2021",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 7(2) of PIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "/OIAE/IGRD/P/CIR/2022/0150 dated November 7, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "10 SEBI/HO/IMD/DF1/CIR/P/2020/157",
+  "type": "ISSUED_UNDER",
+  "target": "Procedural Guidelines for Proxy Advisors",
+  "event_time": ""
+ },
+ {
+  "source": "10 SEBI/HO/IMD/DF1/CIR/P/2020/157",
+  "type": "REPLACES",
+  "target": "10 SEBI/HO/IMD/DF1/CIR/P/2020/157 Extension of implementation timeline",
+  "event_time": ""
+ },
+ {
+  "source": "10CIR/IMD/DF/12/2014 dated June 17, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "RBI stipulations",
+  "event_time": ""
+ },
+ {
+  "source": "17 Master Circular for Mutual Funds",
+  "type": "ISSUED_UNDER",
+  "target": "/P/2016/57 dated May 31, 2016",
+  "event_time": ""
+ },
+ {
+  "source": "22 SEBI/HO/IMD/DF6/CIR/P/2020/113 dated June 30, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "Benami Transactions (Prohibitions) Act, 1988",
+  "event_time": ""
+ },
+ {
+  "source": "22 SEBI/HO/IMD/DF6/CIR/P/2020/113 dated June 30, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "Companies Act, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "22 SEBI/HO/IMD/DF6/CIR/P/2020/113 dated June 30, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "25 Master Circular for Mutual Funds",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "27 CIR/MIRSD/3/2014 dated August 28, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "28SEBI/HO/MIRSD/CRADT/CIR/P/2020/203 dated October 13, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "36 Master Circular for Mutual Funds",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations/guidelines",
+  "event_time": ""
+ },
+ {
+  "source": "5SEBI/HO/MIRSD/DOR/CIR/P/2021/42 dated March 25, 2021",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 17(1)(d)",
+  "event_time": ""
+ },
+ {
+  "source": "5SEBI/HO/MIRSD/DOR/CIR/P/2021/42 dated March 25, 2021",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 17(5)",
+  "event_time": ""
+ },
+ {
+  "source": "5SEBI/HO/MIRSD/DOR/CIR/P/2021/42 dated March 25, 2021",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 9",
+  "event_time": ""
+ },
+ {
+  "source": "7 CIR/MIRSD/3/2015",
+  "type": "ISSUED_UNDER",
+  "target": "Common Reporting Standards (CRS)",
+  "event_time": ""
+ },
+ {
+  "source": "7 CIR/MIRSD/3/2015",
+  "type": "ISSUED_UNDER",
+  "target": "Foreign Account Tax Compliance Act (FATCA)",
+  "event_time": ""
+ },
+ {
+  "source": "7CIR/CFD/CMD/6/2015 dated October 13, 2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "8 SEBI/HO/IMD/DF1/CIR/P/2020/147",
+  "type": "ISSUED_UNDER",
+  "target": "Procedural Guidelines for Proxy Advisors",
+  "event_time": ""
+ },
+ {
+  "source": "AMFI Circular Ref. No. 135/BP/110/2023-24",
+  "type": "ISSUED_UNDER",
+  "target": "AMFI",
+  "event_time": ""
+ },
+ {
+  "source": "BI (Investment Advisers) (Amendment) Regulations, 2023",
+  "type": "ISSUED_UNDER",
+  "target": "regulation 7(1)",
+  "event_time": ""
+ },
+ {
+  "source": "BI/HO/CFD/PoD-1/P/CIR/2024/0154",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (ICDR) Regulations, 2024",
+  "event_time": ""
+ },
+ {
+  "source": "BI/HO/MRD/MRD-PoD-2/P/CIR/2023/166 dated October 06, 2023",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories Act, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "BI/HO/MRD/MRD-PoD-2/P/CIR/2023/166 dated October 06, 2023",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "BRSR",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "BRSR",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/CFD/CMD-2/P/CIR/2021/562 dated May 10, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "CFD/DCR/CIR/2016/139",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "CFD/DIL3/CIR/2017/105",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Rules, 1957",
+  "event_time": ""
+ },
+ {
+  "source": "CFD/DIL3/CIR/2017/26",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Rules, 1957",
+  "event_time": ""
+ },
+ {
+  "source": "CFD/DIL3/CIR/2018/2",
+  "type": "ISSUED_UNDER",
+  "target": "Amendment to public shareholding requirement",
+  "event_time": ""
+ },
+ {
+  "source": "CFD/DIL3/CIR/2018/2",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Rules, 1957",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/DF-1/19/2012",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/DF/14/2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/DF/6/2015 dated September 15, 2015",
+  "type": "ISSUED_UNDER",
+  "target": "RBI stipulations",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FII&C/13/2012",
+  "type": "ISSUED_UNDER",
+  "target": "Revision in framework for",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FII/3/2010",
+  "type": "ISSUED_UNDER",
+  "target": "Corporate debt investment limits to FIIs",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/02/2014",
+  "type": "ISSUED_UNDER",
+  "target": "Operational Guidelines for Designated Depository Participants",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/1/2013",
+  "type": "ISSUED_UNDER",
+  "target": "Debt Allocation Mechanism for FII",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/11/2013",
+  "type": "ISSUED_UNDER",
+  "target": "Utilisation period for Government Debt Limits",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/2/2011",
+  "type": "ISSUED_UNDER",
+  "target": "Circular No. CIR/IMD/FIIC/1/2011",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/20/2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Foreign Portfolio Investor) Regulations, 2014",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/22/2012",
+  "type": "ISSUED_UNDER",
+  "target": "Debt Allocation Mechanism for FII",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/6/2013",
+  "type": "ISSUED_UNDER",
+  "target": "Rationalisation of Debt Limits",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FIIC/9/2013",
+  "type": "ISSUED_UNDER",
+  "target": "FII/QFI investments in Security Receipts",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FPI&C/61/2016",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (FPI) Regulations, 2014",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/IMD/FPIC/123/2016",
+  "type": "ISSUED_UNDER",
+  "target": "Review of requirement of copy of",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/ISD/2/2011",
+  "type": "ISSUED_UNDER",
+  "target": "CIR/ISD/1/2011",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/07/2013",
+  "type": "ISSUED_UNDER",
+  "target": "KYC Requirements for Eligible Foreign investors",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/09/2012",
+  "type": "ISSUED_UNDER",
+  "target": "August 13, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/10/2013 dated October 28, 2013",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/11/2012",
+  "type": "ISSUED_UNDER",
+  "target": "Know Your Client Requirements",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/17/2011 dated August 24, 2011",
+  "type": "ISSUED_UNDER",
+  "target": "Processing of Investor Complaints",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/3/2013",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/3/2014 dated August 28, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "Information regarding Grievance Redressal Mechanism",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/5/2011 dated June 17, 2011",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MIRSD/7/2012 dated July 05, 2012",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DO/37/2010",
+  "type": "ISSUED_UNDER",
+  "target": "December 14, 2010",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DO/37/2010 dated December 14, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/04/2011",
+  "type": "ISSUED_UNDER",
+  "target": "April 07, 2011",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/05/2011",
+  "type": "ISSUED_UNDER",
+  "target": "April 27, 2011",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/17/2014",
+  "type": "SUPERSEDES",
+  "target": "CIR/MRD/DP/14/2013",
+  "event_time": "2014-05-20"
+ },
+ {
+  "source": "CIR/MRD/DP/19/2010",
+  "type": "ISSUED_UNDER",
+  "target": "June 10, 2010",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/19/2010 dated June 10, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/20/2010",
+  "type": "ISSUED_UNDER",
+  "target": "July 1, 2010",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/20/2010 dated July 1, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/21/2012",
+  "type": "ISSUED_UNDER",
+  "target": "August 02, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/22/2010",
+  "type": "ISSUED_UNDER",
+  "target": "July 29, 2010",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/22/2010 dated July 29, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/22/2012",
+  "type": "ISSUED_UNDER",
+  "target": "August 27, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/DP/27/2012 dated November 01, 2012",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "CIR/MRD/ICC/16/2012",
+  "type": "ISSUED_UNDER",
+  "target": "June 15, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "Cir/ISD/1/2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "Cir/ISD/2/2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "Circular 16CIR/CFD/CMD/9/2015 dated November 4, 2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/ISD/2/2011 dated March 24, 2011",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Act/Rules/Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/ISD/AML/3/2010 dated December 31, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/ISD/AML/3/2010 dated December 31, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Act",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/12/2011",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/24/2011 dated December 15, 2011",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/3/2013 dated March 15, 2013",
+  "type": "ISSUED_UNDER",
+  "target": "Debenture Trustee",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/4/2015 dated September 29, 2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (SCRR) Regulations, 1957",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/4/2015 dated September 29, 2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Stock Brokers) Regulations, 1992",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/64/2016 dated July 12, 2016",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Depositories and Participants) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MIRSD/8/2013",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/16/2013 dated May 21, 2013",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DMS/34/2013 dated November 06, 2013",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/10/2013 dated March 21, 2013",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/158/2018 dated December 27, 2018",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation Companies Act 1956",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/18/2015 dated December 09,2015",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/22/2014 dated July 04, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation Companies Act 1956",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/31/2014 dated November 12, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/31/2014 dated November 12, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/31/2014 dated November 12, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/DP/37/2010 dated December 14, 2010",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular CIR/MRD/ICC/16/2012 dated June",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MIRSD/09/2012 dated August 13, 2012",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MIRSD/DPS-III/Cir-23/08 dated July 25, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MRD/DEP/PP/123624/2008 dated April 23, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MRD/DoP/Dep/Cir-29/2004 dated August 24, 2004",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MRD/DoP/Dep/SE/Cir-22/06 dated December 18, 2006",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MRD/DoP/SE/Dep/Cir-2/2009 dated February 10, 2009",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular MRD/DoP/SE/Dep/Cir-4/2005 dated January 28, 2005",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation Companies Act 1956",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No CIR/MRD/DP/20/2012",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No MRD/DoP/SE/Cir-03/2009",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No MRD/DoP/SE/Cir-7/2008",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. CIR/MIRSD/25",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/IMD/DF1/CIR/P/2019/169 dated December 27",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/IMD/IMD POD1/P/CIR/2023/160",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/MIRSD/MIRSD-POD-1/P/CIR/2024/120",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/MIRSD/POD-1/P/CIR/2023/193",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/MIRSD2/DOR/CIR/P/2020/221",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/68",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/MRD/MRD-RAC-1/P/CIR/2022/131",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/OIAE/IGRD/CIR/P/2023",
+  "type": "ISSUED_UNDER",
+  "target": "Online Dispute Resolution (ODR) Platform",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/OIAE/IGRD/CIR/P/2023",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Complaints Redressal System (SCORES) platform",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No. SEBI/HO/OIAE/IGRD/CIR/P/2023/156",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular No.CIR/MIRSD/3/2014 dated August 28, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/HO/MIRSD/DOP/CIR/P/2018/153 dated December 17,2018",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/HO/MIRSD/MIRSD1/CIR/P/2017/104 dated September 21, 2017",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Stock Brokers) Regulations, 1992",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/HO/MIRSD/MIRSD_CRADT/CIR/P/2022/67 dated May 19, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 15(f) of the DT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/HO/MRD/DSA/CIR/P/2016/113 dated October 19, 2016",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 14 of the IA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/HO/MRD/DSA/CIR/P/2016/113 dated October 19, 2016",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/MIRSD/09/2013 dated October 08, 2013",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/MRD/DEP/Cir-3/06 dated February 21, 2006",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SEBI/MRD/SE/DEP/Cir-4/2005 dated January 28, 2005",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Circular SUB-BROK/CIR/02/2001",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Circular no. SEBI/HO/DDHS/CIR/2021/0000000638",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Listing) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "Circular no. SEBI/HO/MIRSD/MIRSD-PoD-2/P/CIR/2024/38",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/74",
+  "event_time": ""
+ },
+ {
+  "source": "Compliance Guidelines for Digital Accessibility",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. SEBI/HO/ITD-1/ITD_VIAP/P/CIR/2025/111",
+  "event_time": ""
+ },
+ {
+  "source": "D/DCR1/CIR/P/2018/85 dated May 28, 2018",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories",
+  "event_time": ""
+ },
+ {
+  "source": "D/DF/16/2014 dated July 18, 2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "D/IMD-I/DOF1/P/CIR/2022/112",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Portfolio Managers) Regulations, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "DDPI",
+  "type": "REPLACES",
+  "target": "PoA",
+  "event_time": ""
+ },
+ {
+  "source": "EGR",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Securities Contracts (Regulation)) Regulations, 1956",
+  "event_time": ""
+ },
+ {
+  "source": "Equity Linked Saving Scheme, 2005",
+  "type": "ISSUED_UNDER",
+  "target": "Ministry of Finance",
+  "event_time": ""
+ },
+ {
+  "source": "FPI Master Circular",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Foreign Portfolio Investors) Regulations, 2019",
+  "event_time": ""
+ },
+ {
+  "source": "Guidelines for Investment Advisers",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 2. (1) (gc)",
+  "event_time": ""
+ },
+ {
+  "source": "Guidelines for Investment Advisers",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 22(3)(iii)",
+  "event_time": ""
+ },
+ {
+  "source": "Guidelines for Investment Advisers",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "HO/(68)2026-IMD-POD-2/I/5780/2026",
+  "type": "ISSUED_UNDER",
+  "target": "extant regulatory framework",
+  "event_time": ""
+ },
+ {
+  "source": "HO/17/11/24(1)2025-DDHS-POD1/I/491/2025",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2024/94",
+  "event_time": "2025-12-18"
+ },
+ {
+  "source": "HO/17/11/24(1)2026-DDHS-POD1/I/5967/2026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/023",
+  "event_time": "2026-02-27"
+ },
+ {
+  "source": "HO/19/34/11(6)2025-AFD-POD1/I/12928/2026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD-1/AFD-1-PoD/P/CIR/2024/42",
+  "event_time": "2026-06-03"
+ },
+ {
+  "source": "HO/19/34/11(6)2025-AFD-POD1/I/12928/2026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD/AFD-PoD-1/P/CIR/2025/066",
+  "event_time": "2026-06-03"
+ },
+ {
+  "source": "HO/38/11/(9)2026-MIRSD-POD/I/15382/2026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2022/153",
+  "event_time": "2026-07-03"
+ },
+ {
+  "source": "HO/38/13/(4)2026-MIRSD-POD/I/4298/2026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-2/P/CIR/2022/163",
+  "event_time": "2026-02-06"
+ },
+ {
+  "source": "HO/38/13/(4)2026-MIRSD-POD/I/4298/2026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/81",
+  "event_time": "2026-02-06"
+ },
+ {
+  "source": "HS/DDHS-POD3/P/CIR/2024/102",
+  "type": "ISSUED_UNDER",
+  "target": "IFSCA",
+  "event_time": ""
+ },
+ {
+  "source": "IIMARP/CIR /08/845/97",
+  "type": "ISSUED_UNDER",
+  "target": "Mutual Fund Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "IIMARP/CIR /08/845/97",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "event_time": ""
+ },
+ {
+  "source": "IIMARP/MF/CIR/05/788/97",
+  "type": "ISSUED_UNDER",
+  "target": "Mutual Fund Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "IIMARP/MF/CIR/05/788/97",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "event_time": ""
+ },
+ {
+  "source": "IIMARP/MF/CIR/07/844/97",
+  "type": "REPLACES",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "IMD Circular Ref. No. SEBI/HO/IMD/IMD-PoD-1/P/CIR/2024/29",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "IMD-I/DOF1/P/CIR/2021/678",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. MFD/CIR/21/25467/2002",
+  "event_time": ""
+ },
+ {
+  "source": "IMD/FII & C/29/2007",
+  "type": "ISSUED_UNDER",
+  "target": "FII investments in Debt Se",
+  "event_time": ""
+ },
+ {
+  "source": "IMD/FPIC/CIR/P/2017/30",
+  "type": "ISSUED_UNDER",
+  "target": "Investments by FPIs in Government securities",
+  "event_time": ""
+ },
+ {
+  "source": "IMD/FPIC/CIR/P/2017/74",
+  "type": "ISSUED_UNDER",
+  "target": "Investments by FPIs in Government securities",
+  "event_time": ""
+ },
+ {
+  "source": "IMD/FPIC/CIR/P/2017/81",
+  "type": "ISSUED_UNDER",
+  "target": "Investments by FPIs in Corporate Debt",
+  "event_time": ""
+ },
+ {
+  "source": "IMD/IMD-TPD-1/P/CIR/2023/173",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "IR/P/2021/9",
+  "type": "ISSUED_UNDER",
+  "target": "powers conferred",
+  "event_time": ""
+ },
+ {
+  "source": "IRSD-PoD1/P/CIR/2024/146 dated October 24, 2024",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Research Analysts) Regulations, 2014",
+  "event_time": ""
+ },
+ {
+  "source": "InvIT",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Underwriters) Regulations, 1993",
+  "event_time": ""
+ },
+ {
+  "source": "MFD/CIR/9/120/2000 dated November 24, 2000",
+  "type": "ISSUED_UNDER",
+  "target": "Mutual Fund Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "MFD/CIR/9/120/2000 dated November 24, 2000",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "MFD/CIR/9/120/2000 dated November 24, 2000",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD Circular Ref. No. SEBI/HO/MIRSD/POD-1/P/CIR/2024/81",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD-PoD-1/P/CIR/2025/003 dated January 08, 2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/DPS-2/RTA/Cir-17/2008 dated May 06, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/DPS-III/Cir-23/08",
+  "type": "ISSUED_UNDER",
+  "target": "July 25, 2008",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/DPS-III/Cir-23/08 dated July 25, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/DPS-III/Cir-9/07",
+  "type": "ISSUED_UNDER",
+  "target": "July 3, 2007",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/DPS-III/Cir-9/07 dated July 3, 2007",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/SE/Cir-19/2009",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/SE/Cir-21/2011",
+  "type": "ISSUED_UNDER",
+  "target": "October 5, 2011",
+  "event_time": ""
+ },
+ {
+  "source": "MIRSD/SE/Cir-21/2011 dated October 5, 2011",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circulars",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/Cir-20/2008",
+  "type": "ISSUED_UNDER",
+  "target": "June 30, 2008",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/Cir-20/2008 dated June 30, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/Cir-5/2007",
+  "type": "ISSUED_UNDER",
+  "target": "April 27, 2007",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/Cir-5/2007 dated April 27, 2007",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/Dep/VM/182963/2009 dated November 12, 2009",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/SE/Dep/Cir-2/2009",
+  "type": "ISSUED_UNDER",
+  "target": "February 10, 2009",
+  "event_time": ""
+ },
+ {
+  "source": "MRD/DoP/SE/Dep/Cir-2/2009 dated February 10, 2009",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "Master Circular No. SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Master Circular for Mutual Funds",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "Master Circular for Mutual Funds",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. MFD/CIR/14/18337/2002",
+  "event_time": ""
+ },
+ {
+  "source": "Master Circular in force",
+  "type": "REPLACES",
+  "target": "Previous circulars mentioned in Annexure 19",
+  "event_time": ""
+ },
+ {
+  "source": "Master Circular no. SEBI/HO/DDHS/PoD1/P/CIR/2024/54",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "Monitoring of provisions of this circular",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 28S of the CRA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "NPCI/UPI/OC No. 127/ 2021-22",
+  "type": "REPLACES",
+  "target": "Previous UPI transaction limit regulation",
+  "event_time": ""
+ },
+ {
+  "source": "No. MFD/CIR/4/51/2000 dated June 5, 2000",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "Operating Manual for Risk Management",
+  "type": "ISSUED_UNDER",
+  "target": "Risk Management System",
+  "event_time": ""
+ },
+ {
+  "source": "Operational Circular no. SEBI/HO/DDHS/P/CIR/2021/613",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "PoD/P/CIR/2025/80",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "Prevention of Money Laundering Rules, 2005",
+  "type": "REPLACES",
+  "target": "Identification of Beneficial Ownership guidelines",
+  "event_time": ""
+ },
+ {
+  "source": "Regulation 22(1A) of the PM Regulations",
+  "type": "REPLACES",
+  "target": "Regulation 22(1) of the PM Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SD/DPS- III/Cir-23/08 dated July 25, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "The Limitation Act, 1963",
+  "event_time": ""
+ },
+ {
+  "source": "SE/Dep/Cir-4/2005 dated January 28, 2005",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular CIR/MIRSD/13/2013 dated December 26, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular CIR/MIRSD/16/2011 dated August 22, 2011",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular CIR/MIRSD/64/2016 dated July 12, 2016",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular CIR/MIRSD/66/2016 dated July 21, 2016",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular MIRSD/SE/CIR-21/2011 dated October 05, 2011",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular SEBI/HO/MIRSD/DOP/CIR/P/2021/31 dated March 10, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular SEBI/MRD/SE/CIR-34/2003/29/09 dated September 29, 2003",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI",
+  "type": "ISSUED_UNDER",
+  "target": "Circular SMDRP/POLICY/CIR-39/2001 dated July 18, 2001",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI (Investment Advisers) (Amendment) Regulations, 2023",
+  "type": "REPLACES",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI (LODR) Regulations",
+  "type": "ISSUED_UNDER",
+  "target": "7CIR/CFD/CMD/6/2015 dated October 13, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI (Mutual Funds) Regulation 1996",
+  "type": "REPLACES",
+  "target": "SEBI (Mutual Funds) Regulation 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI (Research Analysts) Regulations, 2014",
+  "type": "REPLACES",
+  "target": "SECC Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular No. MFD/CIR/16/400/02 dated March",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulation 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular No. SEBI/HO/CDMRD/DNPMP/CIR/P/2020/206",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular No. SEBI/HO/IMD/IMD-I DOF1/P/CIR/2022/133",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Portfolio Managers) Regulations, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular No. SEBI/HO/IMD/IMD-RAC-2/P/CIR/2023/000175",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular No. SEBI/HO/IMD/IMD-RAC-2/P/CIR/2024/000015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular No. SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2022/65",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/142",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular SEBI/HO/IMD/DF2/CIR/P/2019/65",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2022/153",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. SEBI/HO/MIRSD/DOP/P/CIR/2021/595",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2022/153",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. SEBI/HO/MIRSD/DoP/P/CIR/2022/109",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Circular no. SEBI/HO/CDMRD/DMP/CIR/P/2016/78",
+  "type": "ISSUED_UNDER",
+  "target": "spot price polling mechanism",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Letter SEBI/HO/MIRSD/PoD",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Master Circular No. SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/136",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI Master Circular No. SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CDMRD/DMP/CIR/P/2018/126",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular CIR/MRD/DSA/33/2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/CFD/DIL/2/2010",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/IMD/DF/14/2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/IMD/DF/16/2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/IMD/DF/19/2011",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular CIR/IMD/DF/19/2011",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/IMD/DF/23/2012",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular CIR/IMD/DF/23/2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/MRD/DP/10/2012",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular for Depositories",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/MRD/DP/41/2010",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular for Depositories",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular CIR/MRD/DRMNP/25/2014",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular DOF1/P/CIR/2021/694",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/(83)2025-IMD-POD-1/I/152/2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/(83)2025-IMD-POD-1/I/152/2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/(83)2025-IMD-POD-1/I/2027/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/(92)2026-IMD-POD-2/I/16006/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 2026",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/(92)2026-IMD-POD-2/I/6961/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/(92)2026-IMD-POD-2/I/7885/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. HO/(92)2026-IMD-POD-2/I/6961/2026",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/13/19/13(2)2025-ITD-1_VIAP/I/187/2025",
+  "type": "ISSUED_UNDER",
+  "target": "Digital Accessibility circulars of SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/17/11/12(3)2025-DDHS-POD1/I/144/2025",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 2A of the DT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/17/11/24(1)2025-DDHS-POD1/I/491/2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/17/11/24(1)2026-DDHS-POD1/I/5967/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/(1)2025-AFD-FPICELL/I/5928/2026",
+  "type": "ISSUED_UNDER",
+  "target": "Custodian Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/(1)2025-AFD-FPICELL/I/5928/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular CIR/MIRSD/24/2011",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/(1)2025-AFD-FPICELL/I/5928/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular no. CIR/MIRSD/5/2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/(8)2025-AFD-POD1/I/1266/2025",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 20(18) of AIF Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/34/11(5)2025-AFD-POD1/I/188/2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/34/11(8)2025-AFD-POD1/I/4335/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2024",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/34/11(9)2025-AFD-POD1/I/2286/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2024",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/19/34/14(5)2025-AFD-POD2/I/2703/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Foreign Portfolio Investors) Regulations, 2019",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/24/13/15(2)2026-IMD-RAC4/I/5764/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/38/11/11(3)2025-MIRSD-POD/I/1101/2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/38/12/11(1)2026-MIRSD-POD/I/4360/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Research Analysts) Regulations, 2014",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/38/12/11(2)2026-MIRSD-POD/I/4300/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/38/14/(4)2026-MIRSD-POD/I/10557/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Credit Rating Agencies) Regulations, 1999",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/38/14/(4)2026-MIRSD-POD/I/10557/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Intermediaries) Regulations, 2008",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/38/44/12(1)2026-MIRSD-TPD1",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/42/36/12(4)2025-OIAE-IAD3",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/11/12(1)2025-MRD-POD3",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/12/11(5)2025-MRD-POD3/I/196/2025",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/13/14(1)2026-MRD-TPD1/I/4755/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/16/13(4)2026-MRD-POD1/I/14266/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/136",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/16/14(1)2026-MRD-POD1/I/18580/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/136",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/16/14(1)2026-MRD-POD1/I/7115/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/136",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/47/17/12(11)2025-MRD-POD3/I/11107/2026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular HO/49/14/14(6)2025-CFD-PoD1/I/2771/2026",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 292F of the ICDR Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/CFD/DIL/ASBA/1/2009/30/12",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD-1/PoD/CIR/P/2022/108",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD-1/PoD/P/CIR/2022/155",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD-1/PoD/P/CIR/2022/157",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2024/111",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/AFD-POD-1/P/CIR/2024/111",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Venture Capital Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/AFD-PoD-2/CIR/P/2023/148",
+  "type": "ISSUED_UNDER",
+  "target": "FPI Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/AFD-PoD-2/P/CIR/2024/70",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation SEBI/HO/MRD2/DCAP/CIR/P/2019/146",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/AFD-PoD-2/P/CIR/2024/77",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Foreign Portfolio Investors) Regulations, 2019",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD-I/P/CIR/2023/098",
+  "type": "ISSUED_UNDER",
+  "target": "CIR/IMD/DF/14/2014",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD-I/P/CIR/2023/098",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/IMD/DF6/CIR/P/2020/24",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD-I/P/CIR/2024/026",
+  "type": "ISSUED_UNDER",
+  "target": "AIF Regulations Amendment",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD-I/P/CIR/2024/026",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. SEBI/HO/AFD/PoD1/CIR/2023/098",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD/CIR/2023/15",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD/CIR/2023/97",
+  "type": "ISSUED_UNDER",
+  "target": "CIR/IMD/DF/14/2014",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD/CIR/2023/97",
+  "type": "ISSUED_UNDER",
+  "target": "CIR/IMD/DF/16/2014",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD/CIR/2023/97",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD1/CIR/2023/189",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/CDMRD_DRM/P/CIR/2021/689",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/CDMRD_DRM/P/CIR/2022/50",
+  "type": "ISSUED_UNDER",
+  "target": "SECC Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/DMP/CIR/P/2017/61",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/DMP/CIR/P/2018/134",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/DNP/CIR/P/2022/34",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/DNPMP/CIR/P/2020/118",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CDMRD/DRMP/CIR/P/2018/111",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/31",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (ICDR) Regulations, 2024",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/DIL1/CIR/P/2020/249",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/DIL2/CIR/P/2018/138",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/DIL2/CIR/P/2019/76",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/DIL2/P/CIR/2022/75",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/POD-2/P/CIR/2023/93",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/PoD-1/P/CIR/2023/157",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Act",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/PoD-1/P/CIR/2023/157",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Act, 1956",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/PoD-1/P/CIR/2023/31",
+  "type": "ISSUED_UNDER",
+  "target": "Takeover Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/PoD-1/P/CIR/2024/072",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/PoD-1/P/CIR/2025/33",
+  "type": "ISSUED_UNDER",
+  "target": "Framework on Social Stock Exchange (\u201cSSE\u201d)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/PoD-2/P/CIR/2023/00094",
+  "type": "ISSUED_UNDER",
+  "target": "ICDR Schedule Regulations 2018",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/CFD/SSEP/CIR/P/2022/66",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-1/P/CIR/2025/117",
+  "type": "ISSUED_UNDER",
+  "target": "NCS Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-2/P/CIR/2023/115",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI InvIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-2/P/CIR/2023/116",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI REIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-2/P/CIR/2024/43",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI REIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-2/P/CIR/2024/44",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI InvIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-2/P/CIR/2025/102",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI InvIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD-2/P/CIR/2025/99",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI REIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD1/P/CIR/2023/109",
+  "type": "ISSUED_UNDER",
+  "target": "CIR/MIRSD/14/2011",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD1/P/CIR/2023/109",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD1/P/CIR/2023/109",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/GSD/T&A/CIR/P/2017/42",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS-PoD1/P/CIR/2023/109",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/MIRSD/MIRSD1/CIR/P/2017/38",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/CIR/2021/0000000638",
+  "type": "ISSUED_UNDER",
+  "target": "regulation 101",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/CIR/2021/0000000638",
+  "type": "ISSUED_UNDER",
+  "target": "regulation 52",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2024/142",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 55",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2024/48",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Rules, 1957",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2024/94",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000073",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000103",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/CFD/DIL1/CIR/P/2021/0000000665",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000103",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Rules, 1957",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000103",
+  "type": "ISSUED_UNDER",
+  "target": "Securities laws",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2025/0000000103",
+  "type": "ISSUED_UNDER",
+  "target": "requirements of the Stock Exchange(s)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-2/P/CIR/2025/63",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-2/P/CIR/2025/89",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-3/P/CIR/2024/160",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Credit Rating Agencies) Regulations, 1999",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD-3/P/CIR/2025/007",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Credit Rating Agencies) Regulations, 1999",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-PoD/P/CIR/2025/0000000137",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-RAC-1/P/CIR/2023/176",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular ref. no. SEBI/HO/GSD/TAD/P/CIR/2023/149",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-RAC-1/P/CIR/2023/177",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular ref. no. SEBI/HO/GSD/TAD/P/CIR/2023/149",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-RAC-1/P/CIR/2023/178",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2022/170",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/0000000006",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Listing) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/0000000103",
+  "type": "ISSUED_UNDER",
+  "target": "regulation 52(2)(f) of the Listing Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/00139",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/176",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div3/P/CIR/2021/673",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div3/P/CIR/2021/674",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI REIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div3/P/CIR/2022/52",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI REIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/DDHS_Div3/P/CIR/2022/53",
+  "type": "ISSUED_UNDER",
+  "target": "InvIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/P/CIR/2021/031",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/P/CIR/2021/613",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/P/CIR/2022/00144",
+  "type": "REPLACES",
+  "target": "SEBI circular SEBI/HO/DDHS/P/CIR/2021/613",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/P/CIR/2022/0028",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/P/CIR/2023/50",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/RACPOD1/CIR/P/2022/136",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/DDHS/RACPOD1/CIR/P/2023/003",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD-1/DF9/CIR/2022/032",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF1/CIR/P/2017/87",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF1/CIR/P/2019/066",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF2/CIR/P/2019/12",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF2/CIR/P/2020/156",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation Mutual Fund Industry",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF3/CIR/P/2017/114",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF3/CIR/P/2020/228",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DF6/CIR/P/2020/24",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/DOF2/P/CIR/2022/69",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-I/DF9/P/CIR/2021/620",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-I/DOF1/P/CIR/2022/112",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Portfolio Managers) Regulations, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-I/DOF2/P/CIR/2022/81",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-I/PoD1/P/CIR/2023/125",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-I/PoD1/P/CIR/2023/125",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular No. SEBI/HO/CFD/CFD-SEC-2/P/CIR/2023/122",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-POD-1/P/CIR/2023/38",
+  "type": "ISSUED_UNDER",
+  "target": "relevant Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/74",
+  "type": "ISSUED_UNDER",
+  "target": "Policy related letters/Emails issued by SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/74",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations5",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-PoD-1/P/CIR/2024/90",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/IMD-PoD-2/P/CIR/2023/40",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/POD-II/CIR/P/2023/0069",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/PoD1/CIR/P/2024/106",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/IMD/PoD1/CIR/P/2024/150",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/74",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2025/60",
+  "type": "ISSUED_UNDER",
+  "target": "Cybersecurity and Cyber Resilience Framework (CSCRF)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD-PoD-2/P/CIR/2023/89",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD-PoD-2/P/CIR/2023/90",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/CRADT/CIR/P/2022/38",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/CRADT/CIR/P/2022/38",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2019/113",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2019/113",
+  "type": "ISSUED_UNDER",
+  "target": "Rules framed there under",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2019/123",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2020/158",
+  "type": "ISSUED_UNDER",
+  "target": "PoA Guidelines, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2020/28",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/CIR/P/2020/80",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/P/CIR/2021/595",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP/P/CIR/2022/109",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP1/CIR/P/2018/80",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOP1/CIR/P/2018/87",
+  "type": "ISSUED_UNDER",
+  "target": "SCRR",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOS3/CIR/P/2018/104",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DOS3/CIR/P/2018/104",
+  "type": "ISSUED_UNDER",
+  "target": "Rules framed there under",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DoP/P/CIR/2022/119",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/DoP/P/CIR/2022/143",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-POD-1/P/CIR/2024/101",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 14 of the IA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-POD-1/P/CIR/2024/101",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 14 of the RA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2022/137",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/187",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/24",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/24",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/42",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/72",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/83",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/164",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/53",
+  "type": "ISSUED_UNDER",
+  "target": "Stock Brokers Regulations, 1992",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/82",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/95",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/146",
+  "type": "ISSUED_UNDER",
+  "target": "Research Analysts",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/146",
+  "type": "ISSUED_UNDER",
+  "target": "Research Report",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/146",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/146",
+  "type": "ISSUED_UNDER",
+  "target": "advertisement code",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/146",
+  "type": "ISSUED_UNDER",
+  "target": "research recommendations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/91",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/95",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD-SEC-3/P/CIR/2024/34",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD_CRADT/CIR/P/2021/618",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD_CRADT/CIR/P/2021/618",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD_DPIEA/P/CIR/2022/83",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2022/70",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/POD-1/P/CIR/2023/158",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/POD-1/P/CIR/2023/158",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/POD-1/P/CIR/2023/158",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/HO/MIRSD/RTAMB/CIR/P/2021/601",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/POD-1/P/CIR/2023/193",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/POD-1/P/CIR/2024/81",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/RTAMB/CIR/P/2021/601",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/SEC-5/P/CIR/2022/99",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/SEC-5/P/CIR/2023/0026",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/SEC-FATF/P/CIR/2023/0170",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/SECFATF/P/CIR/2023/169",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/SECFATF/P/CIR/2024/12",
+  "type": "ISSUED_UNDER",
+  "target": "Common Reporting Standard (CRS)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MIRSD/SECFATF/P/CIR/2024/12",
+  "type": "ISSUED_UNDER",
+  "target": "Foreign Account Tax Compliance Act (FATCA)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/DP/CIR/P/2018/67",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-POD-1/P/CIR/2023/78",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-1/P/CIR/2024/168",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular for Depositories",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/016",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/166",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-3/P/CIR/2023/10",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-3/P/CIR/2023/134",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/65",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-PoD-3/P/CIR/2025/58",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations on settlement cycles",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-RAC-1/P/CIR/2022/131",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/MRD-RAC-1/P/CIR/2022/131",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/POD-III/CIR/P/2025/112",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular No. SEBI/HO/MRD-PoD2/CIR/P/2024/00181",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/POD-III/CIR/P/2025/112",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular No. SEBI/HO/MRD/MRD-PoD-1/P/CIR/2024/168",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/TPD/CIR/P/2024/171",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/TPD/CIR/P/2024/171",
+  "type": "REPLACES",
+  "target": "SEBI circular HO/47/13/14(1)2026-MRD-TPD1/I/4755/2026",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD/TPD/CIR/P/2025/122",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/DCAP/CIR/P/2020/127",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/DCAP/P/CIR/2022/60",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/DDAP/CIR/P/2021/18",
+  "type": "ISSUED_UNDER",
+  "target": "KRA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/MRD2_DCAP/P/CIR/2022/90",
+  "type": "ISSUED_UNDER",
+  "target": "Circular CIR/MRD/DoP-1/P/00108/2018",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/MRD2_DCAP/P/CIR/2022/90",
+  "type": "ISSUED_UNDER",
+  "target": "Circular SMDRP/DC/CIR-15/02",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/MRD2_DCAP/P/CIR/2022/90",
+  "type": "ISSUED_UNDER",
+  "target": "Circular SMDRP/DC/CIR-8/01",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/MRD2_DCAP/P/CIR/2022/90",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories Act, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Depositories and Participants) Regulations, 2018",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/MRD2_DCAP/P/CIR/2022/165",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/IGRD/CIR/P/2023/156",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Complaint Redressal System (SCORES)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/131",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/135",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/135",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Act, 1992",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/135",
+  "type": "ISSUED_UNDER",
+  "target": "Securities Contracts (Regulation) Act, 1956",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2023/191",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2025/110",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/HO/OIAE/OIAE_IAD-3/P/ON/2025/01650",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular SEBI/IMD/MC No.3/10554/2012",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation for Mutual Funds",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI circular no. SEBI/HO/MRD2/MRD2_DCAP/P/CIR/2021/0000000591",
+  "type": "ISSUED_UNDER",
+  "target": "cash segment",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/CFD/DILDIP/29/2008/01/02",
+  "type": "ISSUED_UNDER",
+  "target": "February 1, 2008",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/CFD/DILDIP/29/2008/01/02 dated February 1, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD-1/AFD-1-PoD/P/CIR/2024/39",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD-1/AFD-1-PoD/P/CIR/2024/39",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "event_time": "2024-05-07"
+ },
+ {
+  "source": "SEBI/HO/AFD-1/PoD/P/CIR/2023/053",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/AFD-POD-1/P/CIR/2024/111",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/AFD-PoD-2/P/CIR/2024/77",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/76",
+  "event_time": "2024-06-05"
+ },
+ {
+  "source": "SEBI/HO/AFD/AFD\u2013PoD-2/P/CIR/2024/40",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations related to Custodians",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/P/CIR/2023/043",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD-2/CIR/P/2022/175",
+  "event_time": "2023-03-27"
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD-1/P/CIR/2024/123",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD/CIR/2023/054",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD/CIR/2024/028",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular No. SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD/CIR/P/2023/137",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "event_time": "2023-08-04"
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD1/CIR/2023/186",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular no. SEBI/HO/AFD/PoD1/CIR/2023/96",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD/PoD1/CIR/2024/2",
+  "event_time": "2023-07-31"
+ },
+ {
+  "source": "SEBI/HO/AFD/SEC-1/P/CIR/2024/22",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/SEC-1/P/CIR/2024/22",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular SEBI/HO/AFD/PoD1/P/CIR/2023/130",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/AFD/SEC-3/P/CIR2025/85",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CDMRD/DMP/P/CIR/2021/589",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CDMRD/DNPMP/CIR/P/2020/118",
+  "event_time": "2021-07-01"
+ },
+ {
+  "source": "SEBI/HO/CDMRD/DMP/P/CIR/2022/36",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2023/123 dated July 13, 2023",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/129",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/PoD-1/P/CIR/2022/120",
+  "event_time": "2025-09-19"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/129",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/PoD-1/P/CIR/2023/196",
+  "event_time": "2025-09-19"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/31",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/PoD-1/P/CIR/2024/0154",
+  "event_time": "2025-03-11"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2024/0161",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/IGRD/P/CIR/2022/0151",
+  "event_time": "2024-11-21"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2024/51",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2024/7",
+  "event_time": "2024-05-21"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2024/7",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2023/123",
+  "event_time": "2024-01-25"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2025/35",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/CFD-PoD-2/CIR/P/2024/185",
+  "event_time": "2025-03-20"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2025/93",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2025/18",
+  "event_time": "2025-06-26"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2025/93",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/CFD-PoD-2/P/CIR/2025/37",
+  "event_time": "2025-06-26"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-SEC-2/P/CIR/2023/122",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/PoD2/CIR/P/2023/120",
+  "event_time": "2023-07-12"
+ },
+ {
+  "source": "SEBI/HO/CFD/CFD-TPD-1/P/CIR/2024/55",
+  "type": "ISSUED_UNDER",
+  "target": "ICDR Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/CMD1/CIR/P/2019/140",
+  "type": "ISSUED_UNDER",
+  "target": "disclosure formats",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/CMD1/CIR/P/2019/140 dated November 21, 2019",
+  "type": "ISSUED_UNDER",
+  "target": "disclosure requirements for listed debt instruments",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/CMD1/CIR/P/2020/144 dated July 31, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "Indian Stamp Act, 1899",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DCR/17/2015",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DCR1/CIR/P/2018/85",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DCR2/P/CIR/2021/0661 dated November 23, 2021",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DIL/CIR/P/2021/614",
+  "type": "ISSUED_UNDER",
+  "target": "ICDR Regulations 2018",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DIL1/CIR/P/2019/192",
+  "type": "ISSUED_UNDER",
+  "target": "Unpaid Dues Report",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DIL1/CIR/P/2020/215",
+  "type": "ISSUED_UNDER",
+  "target": "Empowering the stock exchanges",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DIL1/P/CIR/2021/0660",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DIL2/CIR/P/2021/0000000657",
+  "type": "ISSUED_UNDER",
+  "target": "Schemes of Arrangement circular",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/DIL2/CIR/P/2022/45",
+  "type": "ISSUED_UNDER",
+  "target": "Unified Payment Interface",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/PoD-1/P/CIR/2022/120 dated September 19, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "ICDR Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/PoD-1/P/CIR/2022/120 dated September 19, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/PoD-1/P/CIR/2023/196",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/PoD-1/P/CIR/2022/120",
+  "event_time": "2023-12-28"
+ },
+ {
+  "source": "SEBI/HO/CFD/PoD-1/P/CIR/2024/0154",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (ICDR) Regulations, 2024",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CFD/PoD-1/P/CIR/2024/0154",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CFD/SSEP/CIR/P/2022/66",
+  "event_time": "2024-11-11"
+ },
+ {
+  "source": "SEBI/HO/CFD/SSEP/CIR/P/2022/66",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/CIR/P/2017/79 Guidelines for",
+  "type": "ISSUED_UNDER",
+  "target": "Guidelines",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS-PoD-2/P/CIR/2023/174",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular for InvITs",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/CIR/P/2020/233",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS-POD2/P/CIR/2023/111",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/DDHS-RACPOD2/P/CIR/2023/6",
+  "event_time": "2023-07-03"
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS-PoD-1/P/CIR/2024/129",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/PoD1/P/CIR/2024/54",
+  "event_time": "2024-09-26"
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS-PoD/P/CIR/2025/0000000137",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2022/154",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/020",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS-RACPOD1/P/CIR/2023/9",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/0000000152",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/P/CIR/2021/613",
+  "event_time": "2022-11-10"
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/142",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/176",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/106",
+  "event_time": "2022-12-19"
+ },
+ {
+  "source": "SEBI/HO/DDHS/P/CIR/2021/0692",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/P/CIR/2022/00144",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DDHS/P/CIR/2023/0164",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/P/CIR/2022/0063",
+  "event_time": "2023-10-06"
+ },
+ {
+  "source": "SEBI/HO/DDHS/P/CIR/2023/50",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/106",
+  "event_time": "2023-03-31"
+ },
+ {
+  "source": "SEBI/HO/DDHS/P/CIR/2023/50",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD_CRADT/CIR/P/2022/67",
+  "event_time": "2023-03-31"
+ },
+ {
+  "source": "SEBI/HO/DDHS/PoD1/P/CIR/2023/119",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/167",
+  "event_time": "2021-08-10"
+ },
+ {
+  "source": "SEBI/HO/DDHS/PoD2/P/CIR/2023/107",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular for InvITs",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/DEPA-II/DEPA-II_SRG/P/CIR/2024/178",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. SEBI/HO/DEPA-III/DEPA-III_SSU/P/CIR/2022/25",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/GSD/T&A/CIR/P/2017/42 dated May 16, 2017",
+  "type": "ISSUED_UNDER",
+  "target": "Digital mode of payment",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD-1/DOF1/P/CIR/2022/77",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Portfolio Managers) Regulations, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/DF1/CIR/P/2020/26",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Portfolio Managers) Regulations, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/DF2/CIR/P/2016/68",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/DF2/CIR/P/2020/156",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/IMD/DF5/CIR/P/2018/109",
+  "event_time": "2020-08-24"
+ },
+ {
+  "source": "SEBI/HO/IMD/DF2/CIR/P/2022/102",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/IMD/DOF2/P/CIR/2022/69",
+  "event_time": "2022-07-28"
+ },
+ {
+  "source": "SEBI/HO/IMD/DF3/CIR/P/2017/114",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/DF6/CIR/P/2020/113 dated June 30, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "Indian Stamp Act, 1899",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/DF6/CIR/P/2020/24",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-I/DOF1/P/CIR/2021/0000000679",
+  "type": "ISSUED_UNDER",
+  "target": "Code of Conduct",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-I/DOF1/P/CIR/2021/0000000679",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Portfolio Managers) Regulations, 2020",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-POD1/P/CIR/2023/005",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/046",
+  "type": "SUPERSEDES",
+  "target": "DOF1/P/CIR/2022/133",
+  "event_time": "2023-03-29"
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/74",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2024/29",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2024/90",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/IMD/IMD-RAC-2/P/CIR/2023/60",
+  "event_time": "2024-06-27"
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-PoD-2/P/CIR/2023/142",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular No. SEBI/HO/IMD/IMD-PoD-1/P/CIR/2023/74",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-RAC-1/P/CIR/2024/179",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-RAC-2/P/CIR/2023/60",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/IMD-TPD-1/P/CIR/2023/173 dated October 20, 2023",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/IMD/PoD2/P/CIR/2023/152",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/ISD/CIR/P/P/2020/133",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/ISD/CIR/P/P/2020/135",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/ISD/ISD-PoD-2/P/CIR/2024/99",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 7(2) of PIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/ISD/ISD-PoD-2/P/CIR/2024/99",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (PIT) Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/IMD/IMD-I/DOF2/P/CIR/2022/81",
+  "event_time": "2024-08-20"
+ },
+ {
+  "source": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/TPD/P/CIR/2022/80",
+  "event_time": "2024-08-20"
+ },
+ {
+  "source": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD/TPD/P/CIR/2023/147",
+  "event_time": "2024-08-20"
+ },
+ {
+  "source": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD1/MRD1_DTCS/P/CIR/2022/68",
+  "event_time": "2024-08-20"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/ MIRSD-PoD-2/P/CIR/2023/51",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/ MIRSD-PoD-2/P/CIR/2023/51",
+  "type": "ISSUED_UNDER",
+  "target": "advertisement code",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/CRADT/CIR/P/2020/230",
+  "type": "ISSUED_UNDER",
+  "target": "circular",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/CRADT/CIR/P/2022/67 dated May 19, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Debenture Trustee) Regulations, 2022",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOP/CIR/P/2019/69 dated May 28, 2019",
+  "type": "ISSUED_UNDER",
+  "target": "Unlawful Activities (Prevention) Act, 1967",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOP/CIR/P/2021/36 dated March 25, 2021",
+  "type": "ISSUED_UNDER",
+  "target": "Unlawful Activities (Prevention) Act, 1967",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOP/P/CIR/2021/577",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOP/P/CIR/2022/101",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOP/P/CIR/2022/101",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2023/197",
+  "event_time": "2022-07-27"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOP1/CIR/P/2018/73 dated April 20, 2018",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOR/CIR/P/2021/46",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOR/CIR/P/2021/46",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DOS3/CIR/P/2019/70",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DPIEA/CIR/P/2020/115",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DoP/P/CIR/2022/162",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/DoP/P/CIR/2022/119",
+  "event_time": "2022-11-25"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DoP/P/CIR/2022/89",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/DoP/P/CIR/2022/46",
+  "event_time": "2022-06-24"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/DoP/P/CIR/2022/91",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-POD-1/P/CIR/2024/101",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-SEC-3/P/CIR/2024/34",
+  "event_time": "2024-07-12"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2022/153",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD_DPIEA/P/CIR/2022/83",
+  "event_time": "2022-11-11"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/110",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/110",
+  "type": "ISSUED_UNDER",
+  "target": "circular no. SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/084",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/132",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/132",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/95",
+  "event_time": "2023-08-01"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/139",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/181",
+  "type": "ISSUED_UNDER",
+  "target": "BI Regulations or Circulars",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/181",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/187",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2022/153",
+  "event_time": "2023-12-12"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/187",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/110",
+  "event_time": "2023-12-12"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/24",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/14",
+  "event_time": "2023-02-06"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/36",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/IMD/IMD-TPD-1/P/CIR/2023/173",
+  "event_time": "2023-03-10"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "type": "ISSUED_UNDER",
+  "target": "BI Regulations or Circulars",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2021/687",
+  "event_time": "2023-03-16"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/42",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "GETF Scheme",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "Mutual Funds",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (MF) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulation 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI/MFD/CIR/10/039/2001 dated February 9, 2001",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/71",
+  "type": "ISSUED_UNDER",
+  "target": "regulation 56(1) & 56(3)",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/14",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/14",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/24",
+  "event_time": "2024-03-11"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/49",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD-PoD-2/P/CIR/2023/90",
+  "event_time": "2024-05-21"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2024/50",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD-PoD-2/P/CIR/2023/89",
+  "event_time": "2024-05-21"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2025/003",
+  "type": "SUPERSEDES",
+  "target": "HO/38/12/11(2)2026-MIRSD-POD/I/4300/2026",
+  "event_time": "2025-01-08"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013",
+  "type": "ISSUED_UNDER",
+  "target": "Algorithmic Trading",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/108",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/108",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013",
+  "event_time": "2025-07-29"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/51",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Credit Rating Agencies) Regulations, 1999",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/51",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Intermediaries) Regulations, 2008",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/DOP/P/CIR/2022/101",
+  "event_time": "2025-06-17"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/91",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/36",
+  "event_time": "2025-06-23"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/91",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "event_time": "2025-06-23"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2023/197",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/DOP/P/CIR/2022/101",
+  "event_time": "2023-12-28"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/136",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/136",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/75",
+  "event_time": "2024-10-10"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/147",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 19(3) of the IA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/147",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 22 of the IA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/147",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2024/147",
+  "type": "SUPERSEDES",
+  "target": "HO/38/12/11(2)2026-MIRSD-POD/I/4300/2026",
+  "event_time": "2024-10-25"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-PoD1/P/CIR/2025/1",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-SEC-5/P/CIR/2023/022",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD-SEC-5/P/CIR/2023/022",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/DOP/CIR/P/2019/113",
+  "event_time": "2023-02-03"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD2/CIR/P/2016/92",
+  "type": "ISSUED_UNDER",
+  "target": "FMC circular no. FMC/COMPL/IV/KRA-05/11/14",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD2/CIR/P/2016/92",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular for Stock Brokers",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD2/CIR/P/2016/95",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD3/CIR/P/2017/ 72",
+  "type": "ISSUED_UNDER",
+  "target": "Debenture Trustee",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSDSECFATF/P/CIR/2024/78",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-SEC-5/P/CIR/2023/022",
+  "event_time": "2024-06-06"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSDSECFATF/P/CIR/2024/78",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSDSECFATF/P/CIR/2023/091",
+  "event_time": "2024-06-06"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSDSECFATF/P/CIR/2024/78",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/SEC-FATF/P/CIR/2023/0170",
+  "event_time": "2024-06-06"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD_CRADT/CIR/P/2022/67",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD_IT/P/CIR/2021/0000000658",
+  "type": "ISSUED_UNDER",
+  "target": "Framework for Regulatory Sandbox",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2022/65",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/MIRSD_RTAMB/P/CIR/2022/65 dated May 18, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular dated Nov 05, 2019",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/POD-1/P/CIR/2023/181",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/37",
+  "event_time": "2023-11-17"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/POD-1/P/CIR/2023/70",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/MIRSD-PoD-2/P/CIR/2022/163",
+  "event_time": "2023-05-17"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/POD-1/P/CIR/2023/70",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/IGRD/P/CIR/2022/0150",
+  "event_time": "2023-05-17"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/81",
+  "type": "ISSUED_UNDER",
+  "target": "BI Regulations or Circulars",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SEC-5/P/CIR/2022/100",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/DoP/P/CIR/2022/46",
+  "event_time": "2022-07-27"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SEC-5/P/CIR/2023/0026",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/SEC-5/P/CIR/2022/99",
+  "event_time": "2023-02-08"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SECFATF/P/CIR/2023/169",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/AFD-2/CIR/P/2022/175",
+  "event_time": "2023-10-12"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SECFATF/P/CIR/2024/17",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SECFATF/P/CIR/2024/17",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/SECFATF/P/CIR/2023/169",
+  "event_time": "2024-03-19"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SECFATF/P/CIR/2024/21",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/SECFATF/P/CIR/2023/169",
+  "event_time": "2024-04-05"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SECFATF/P/CIR/2024/36",
+  "type": "ISSUED_UNDER",
+  "target": "Prevention of Money Laundering Act, 2002",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD/SECFATF/P/CIR/2024/36",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/SECFATF/P/CIR/2023/169",
+  "event_time": "2024-05-06"
+ },
+ {
+  "source": "SEBI/HO/MIRSD/TPD/CIR/2025/10",
+  "type": "ISSUED_UNDER",
+  "target": "Master Circular No. SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD2/DOR/CIR/P/2020/221 dated November 03, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "Listing agreement",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD2/DOR/CIR/P/2020/221 dated November 03, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (LODR) Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD2/DOR/CIR/P/2020/221 dated November 03, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "bye-laws",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD2/DOR/CIR/P/2020/221 dated November 03, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "investor grievance",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MIRSD2/DOR/CIR/P/2020/221 dated November 03, 2020",
+  "type": "ISSUED_UNDER",
+  "target": "regulations of the stock exchanges",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD-TPD1/CIR/P/2023/55",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI circular no. CIR/MRD/DP/02/2012",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/DOP2DSA2/CIR/P/2019/87 dated August 01, 2019",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/136",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/CDMRD/DMP/P/CIR/2022/64",
+  "event_time": "2023-03-31"
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-1/P/CIR/2023/68",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD/MRD-RAC-1/P/CIR/2022/131",
+  "event_time": "2023-05-10"
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/166",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories Act, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-2/P/CIR/2023/166",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Mutual Funds) Regulations, 1996",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-2/P/CIR/2024/131",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2022/166",
+  "type": "ISSUED_UNDER",
+  "target": "margin trading facility",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/1",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular No. SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/139",
+  "type": "ISSUED_UNDER",
+  "target": "Depositories and Participants Regulations, 2018",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/172",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/20",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/6",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular No. SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/82",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/6",
+  "event_time": "2024-06-14"
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/82",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "event_time": "2024-06-14"
+ },
+ {
+  "source": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2025/58",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/172",
+  "event_time": "2025-04-29"
+ },
+ {
+  "source": "SEBI/HO/MRD/POD-III/CIR/2023/165",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/POD-III/CIR/P/2025/134",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Circular No. SEBI/HO/MRD/MRD-PoD-3/P/CIR/2024/172",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/POD-III/CIR/P/2025/134",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Master Circular No. SEBI/HO/MRD-PoD2/CIR/P/2024/00181",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/TPD-1/P/CIR/2024/124",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/TPD-1/P/CIR/2024/138",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD/TPD/P/CIR/2023/147",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MRD/TPD/P/CIR/2023/146",
+  "event_time": "2023-08-24"
+ },
+ {
+  "source": "SEBI/HO/MRD/TPD/P/CIR/2024/84",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/MRD2/PoD-2/CIR/P/2023/171",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulation",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/OIAE/IGRD/CIR/P/2023/183",
+  "type": "ISSUED_UNDER",
+  "target": "Online Dispute Resolution platform",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/OIAE/IGRD/CIR/P/2023/183",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI Complaint Redressal (SCORES) Platform",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/OIAE/IGRD/CIR/P/2023/183",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/IGRD/CIR/P/2023/156",
+  "event_time": "2023-12-01"
+ },
+ {
+  "source": "SEBI/HO/OIAE/IGRD/P/CIR/2022/0150 dated November 07, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/131",
+  "event_time": "2023-08-11"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/145",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/135",
+  "event_time": "2023-08-11"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2023/195",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2025/32",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/OIAE_IAD-1/P/CIR/2023/0000000163",
+  "event_time": "2025-03-19"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+  "type": "SUPERSEDES",
+  "target": "HO/42/36/12(4)2025-OIAE-IAD3",
+  "event_time": "2026-05-29"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+  "type": "SUPERSEDES",
+  "target": "POD1/P/CIR/2023/160",
+  "event_time": "2026-05-29"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/IMD/IMD-PoD-1/P/CIR/2024/29",
+  "event_time": "2026-05-29"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/MIRSD/POD-1/P/CIR/2024/81",
+  "event_time": "2026-05-29"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2025/110",
+  "event_time": "2026-05-29"
+ },
+ {
+  "source": "SEBI/HO/OIAE/OIAE_IAD-3/P/CIR/2026/12676",
+  "type": "SUPERSEDES",
+  "target": "SEBI/HO/OIAE/OIAE_IAD-3/P/ON/2025/0027",
+  "event_time": "2026-05-29"
+ },
+ {
+  "source": "SEBI/MRD/Dep/Cir-03/2007",
+  "type": "ISSUED_UNDER",
+  "target": "February 13, 2007",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/MRD/Dep/Cir-03/2007 dated February 13, 2007",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/MRD/Dep/Cir-03/2008",
+  "type": "ISSUED_UNDER",
+  "target": "February 28, 2008",
+  "event_time": ""
+ },
+ {
+  "source": "SEBI/MRD/Dep/Cir-03/2008 dated February 28, 2008",
+  "type": "ISSUED_UNDER",
+  "target": "Securities and Exchange Board of India",
+  "event_time": ""
+ },
+ {
+  "source": "SECC Regulations",
+  "type": "REPLACES",
+  "target": "previous SECC Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 28H of CRA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 29 of AIF Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 36 of AIF Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Investment Advisers) Regulations, 2013",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI regulations",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "regulation 14 of RA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "This circular",
+  "type": "ISSUED_UNDER",
+  "target": "securities market regulation",
+  "event_time": ""
+ },
+ {
+  "source": "circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/00139 dated October 10, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "circular SEBI/HO/DDHS/DDHS_Div1/P/CIR/2022/00139 dated October 10, 2022",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI ILDM Regulations, 2015",
+  "event_time": ""
+ },
+ {
+  "source": "circular no. SEBI/HO/MIRSD/MIRSD-PoD-1/P/CIR/2023/084",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI",
+  "event_time": ""
+ },
+ {
+  "source": "debt securities issued by the NBFC/HFC",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (NCS) Regulations, 2021",
+  "event_time": ""
+ },
+ {
+  "source": "direct plan",
+  "type": "ISSUED_UNDER",
+  "target": "17 Master Circular for Mutual Funds",
+  "event_time": ""
+ },
+ {
+  "source": "draft offer document",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 14(5) of the REIT Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "the Master Circular",
+  "type": "ISSUED_UNDER",
+  "target": "Regulation 28S of the CRA Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "the Master Circular",
+  "type": "ISSUED_UNDER",
+  "target": "Regulations",
+  "event_time": ""
+ },
+ {
+  "source": "the Master Circular",
+  "type": "ISSUED_UNDER",
+  "target": "SEBI (Alternative Investment Funds) Regulations, 2012",
+  "event_time": ""
+ },
+ {
+  "source": "the Master Circular",
+  "type": "ISSUED_UNDER",
+  "target": "various provisions",
+  "event_time": ""
+ }
+]

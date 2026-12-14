@@ -1,0 +1,38 @@
+{
+ "repealed_basis_n": 15,
+ "repealed_basis_correct": {
+  "dense": {
+   "as_published": 5,
+   "without_repealed": 13
+  },
+  "graph_supersession": {
+   "as_published": 11,
+   "without_repealed": 13
+  },
+  "graph_supersession_nolines": {
+   "as_published": 5,
+   "without_repealed": 12
+  },
+  "hybrid_rerank": {
+   "as_published": 5,
+   "without_repealed": 13
+  },
+  "hybrid_rerank_inforce": {
+   "as_published": 5,
+   "without_repealed": 7
+  }
+ },
+ "replaced_by_confirmed_by_corpus_wording": {
+  "SEBI (Depositories and Participants) Regulations, 1996 -> SEBI (Depositories and Participants) Regulations, 2012": false,
+  "SEBI (Depositories and Participants) Regulations, 2012 -> SEBI (Depositories and Participants) Regulations, 2018": false,
+  "SEBI (Foreign Portfolio Investors) Regulations, 2014 -> SEBI (Foreign Portfolio Investors) Regulations, 2019": false,
+  "SEBI (Foreign Venture Capital Investors) Regulations, 2000 -> SEBI (Foreign Venture Capital Investors) Regulations, 2024": false,
+  "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2009 -> SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018": false,
+  "SEBI (Mutual Funds) Regulations, 1996 -> SEBI (Mutual Funds) Regulations, 2026": false,
+  "SEBI (Portfolio Managers) Regulations, 1993 -> SEBI (Portfolio Managers) Regulations, 2020": false,
+  "SEBI (Prohibition of Insider Trading) Regulations, 1992 -> SEBI (Prohibition of Insider Trading) Regulations, 2015": false,
+  "SEBI (Registrars to an Issue and Share Transfer Agents) Regulations, 1993 -> SEBI (Registrars to an Issue and Share Transfer Agents) Regulations, 2025": false,
+  "SEBI (Stock Brokers) Regulations, 1992 -> SEBI (Stock Brokers) Regulations, 2026": true,
+  "SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 1997 -> SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011": true
+ }
+}

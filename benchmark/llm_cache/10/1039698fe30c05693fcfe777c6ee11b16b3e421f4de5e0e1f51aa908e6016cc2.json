@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The trading member level position limit for interest rate futures contracts is the higher of 15% of the total open interest or Rs. 1000 crores.\",\"citations\":[8,10],\"abstain\":false}", "input_tokens": 2817, "output_tokens": 48, "latency_s": 1.4457352999597788}

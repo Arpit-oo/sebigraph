@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\": \"The provided SEBI circulars do not contain any information regarding a minimum dividend amount below which no TDS applies for resident individual shareholders.\", \"citations\": [], \"abstain\": true}", "input_tokens": 3309, "output_tokens": 43, "latency_s": 1.9491254000458866}

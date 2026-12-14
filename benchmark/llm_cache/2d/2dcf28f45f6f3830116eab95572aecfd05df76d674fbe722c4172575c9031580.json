@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"The Merchant Banker shall submit a report of compliance with all activities in T+2 to SEBI not later than 10:00 PM on T+2 settlement day.\",\"citations\":[5,6,7],\"abstain\":false}", "input_tokens": 3140, "output_tokens": 52, "latency_s": 2.3682300999062136}

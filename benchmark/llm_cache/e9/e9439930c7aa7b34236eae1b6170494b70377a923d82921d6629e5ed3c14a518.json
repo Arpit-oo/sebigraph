@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"Commodity exchanges must disclose the pay-in and pay-out of commodities made by top 10 clients including hedgers 10 days after completion of settlement.\",\"citations\":[1,2,3,4,5],\"abstain\":false}", "input_tokens": 2670, "output_tokens": 51, "latency_s": 1.8101204999838956}

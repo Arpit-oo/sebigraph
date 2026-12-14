@@ -1,0 +1,1 @@
+{"model": "gpt-4.1-mini-2025-04-14", "text": "{\"answer\":\"For a Life Cycle Fund with a 30-year maturity, when 15-30 years remain to maturity, the equity investment allocation range is 65% to 95%.\",\"citations\":[1,2],\"abstain\":false}", "input_tokens": 3881, "output_tokens": 52, "latency_s": 2.045805800007656}
