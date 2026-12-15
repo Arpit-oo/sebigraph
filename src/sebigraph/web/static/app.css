@@ -27,7 +27,7 @@
   --lift: 0 28px 56px -28px rgba(80, 20, 60, .45);
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
 body { margin: 0; background: var(--cream); color: var(--ink); font: 16px/1.6 var(--font); }
 a { color: var(--teal-deep); font-weight: 600; text-underline-offset: 3px; }
 code { font-size: .88em; background: var(--cream-2); padding: .1em .4em; border-radius: 6px; }
@@ -57,7 +57,7 @@ button.linkish { padding: 0; color: var(--ink); font: inherit; font-weight: 800;
 .more:hover { text-decoration: underline; }
 
 /* ---------- header ---------- */
-.top { position: sticky; top: 0; z-index: 10; background: rgba(253, 248, 230, .92); backdrop-filter: blur(8px); border-bottom: 2px solid var(--ink); }
+.top { position: relative; z-index: 10; background: var(--cream); border-bottom: 2px solid var(--ink); }
 .top-row { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; letter-spacing: -.02em; }
 .brand-cat { width: 30px; height: 30px; fill: var(--ink); }

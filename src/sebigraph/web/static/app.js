@@ -1,4 +1,6 @@
 const $ = (s, el = document) => el.querySelector(s);
+// Jump, not smooth-scroll: a long smooth scroll fights the reader's own wheel and feels stuck.
+const jump = el => window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 16, behavior: "auto" });
 const cat = () => window.neko || { say() {}, mood() {}, check() {}, busy() {}, fail() {}, trace() {} };
 const form = $("#ask"), q = $("#q"), go = $("#go"), statusEl = $("#status");
 const NAMES = {
@@ -96,7 +98,7 @@ async function ask(question) {
     $("#results").hidden = false;
     setStatus("");
     cat().mood("happy", "Answers below, each with its sources.");
-    $("#results").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    jump($("#results"));
   } catch (e) {
     setStatus(e.message, true); cat().fail(e.message);
   } finally {
@@ -144,7 +146,7 @@ $("#check-sample").addEventListener("click", () => {
 });
 $("#brokers-sample").addEventListener("click", () => {
   cq.value = "Client onboarding follows the Master Circular for Stock Brokers, SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/90.";
-  cform.requestSubmit(); cq.scrollIntoView({ behavior: "smooth", block: "center" });
+  cform.requestSubmit();
 });
 async function runCheck(url, init, busy) {
   $("#check-go").disabled = true;
@@ -288,7 +290,7 @@ async function showHistory(n) {
       d.regulation_notes.map(t => `<li class="verif">Not claimed: ${esc(t)}</li>`).join("");
     box.innerHTML =
       `<header><h3><span class="cnum ${d.status}">${esc(d.circular)}</span><span class="badge ${d.status}${d.regulations.length && d.status === "no_replacement" ? " warn" : ""}">${label}</span></h3>` +
-      `<p class="subj">${esc(d.date)}${d.dept ? " · " + esc(d.dept) : ""} ${src}</p><p class="hsubj">${esc(cut(d.subject, 400))}</p></header>` +
+      `<p class="subj">${esc(d.date)}${d.dept && d.dept !== "nan" ? " · " + esc(d.dept) : ""} ${src}</p><p class="hsubj">${esc(cut(d.subject, 400))}</p></header>` +
       (regs ? `<section><h4>Regulation it was issued under</h4><ul class="blist regs">${regs}</ul></section>` : "") +
       `<div class="tl"><section><h4>Replaced by</h4>${newer}</section><section><h4>It replaced (${d.replaces.length})</h4>${older}</section></div>` +
       (d.path.length ? `<section class="path"><h4>Supersession path, newest first</h4><ul class="trail">${d.path.map(l => `<li>${trailItem(l)}</li>`).join("")}</ul></section>` : "");
@@ -296,7 +298,7 @@ async function showHistory(n) {
       b.previousElementSibling.querySelectorAll("li[hidden]").forEach(li => li.hidden = false); b.remove();
     }));
     box.hidden = false; xerr(""); cat().trace(d);
-    $("#explore").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    jump($("#history"));
   } catch (e) { xerr(e.message); }
 }
 $("#explore-form").addEventListener("submit", async e => {
